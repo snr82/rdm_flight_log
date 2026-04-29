@@ -1,0 +1,1001 @@
+flight_number,airline_name,departure_airport,departure_city,departure_country,departure_time,arrival_airport,arrival_city,arrival_country,duration_hours,flight_date
+UA2781,United Airlines,Los Angeles International,Los Angeles,USA,8:05 PM,San Francisco International,San Francisco,USA,19.41,9/21/2022
+LH5493,Lufthansa,Frankfurt Airport,Frankfurt,Germany,7:37 PM,Charles de Gaulle,Paris,France,7.16,6/28/2022
+AM6970,Aeroméxico,Benito Juárez International,Mexico City,Mexico,5:40 AM,O'Hare International,Chicago,USA,12.78,12/25/2022
+KL2393,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,2:33 AM,Charles de Gaulle,Paris,France,10.85,4/11/2022
+TG7432,Thai Airways,Suvarnabhumi,Bangkok,Thailand,11:51 AM,Changi,Singapore,Singapore,19.19,2/9/2022
+NZ7268,Air New Zealand,Auckland Airport,Auckland,New Zealand,1:20 AM,Changi,Singapore,Singapore,21.01,9/9/2022
+QF2960,Qantas,Sydney Airport,Sydney,Australia,3:42 PM,Melbourne Airport,Melbourne,Australia,21.02,9/30/2022
+BA7332,British Airways,Heathrow,London,UK,2:19 PM,Charles de Gaulle,Paris,France,22.63,4/26/2022
+SK7967,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,1:26 AM,Charles de Gaulle,Paris,France,1.8,6/6/2022
+AA4866,American Airlines,John F. Kennedy International,New York,USA,5:03 PM,Miami International,Miami,USA,22.48,3/26/2022
+SA6503,South African Airways,O.R. Tambo International,Johannesburg,South Africa,9:49 AM,Charles de Gaulle,Paris,France,6.86,10/28/2022
+QF5189,Qantas,Sydney Airport,Sydney,Australia,5:24 PM,Melbourne Airport,Melbourne,Australia,13.77,9/30/2022
+SQ4809,Singapore Airlines,Changi,Singapore,Singapore,12:48 PM,Leonardo da Vinci International,Rome,Italy,3.32,7/21/2022
+AZ5690,Alitalia,Leonardo da Vinci International,Rome,Italy,8:14 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,6.22,10/6/2022
+AM8243,Aeroméxico,Benito Juárez International,Mexico City,Mexico,5:58 AM,Charles de Gaulle,Paris,France,18.98,8/12/2022
+SK3846,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,3:57 PM,Charles de Gaulle,Paris,France,12.65,10/16/2022
+KE9571,Korean Air,Incheon International,Seoul,South Korea,11:57 AM,Haneda,Tokyo,Japan,10.06,6/13/2022
+SQ3572,Singapore Airlines,Changi,Singapore,Singapore,3:44 AM,Beijing Capital International,Beijing,China,8.81,2/22/2022
+AM2356,Aeroméxico,Benito Juárez International,Mexico City,Mexico,10:12 PM,O'Hare International,Chicago,USA,1.01,8/7/2022
+SA1576,South African Airways,O.R. Tambo International,Johannesburg,South Africa,9:11 AM,Leonardo da Vinci International,Rome,Italy,9.71,12/4/2022
+AC4673,Air Canada,Toronto Pearson,Toronto,Canada,3:42 PM,Arturo Merino Benítez International,Santiago,Chile,18.4,5/2/2022
+QF4792,Qantas,Sydney Airport,Sydney,Australia,6:22 AM,Melbourne Airport,Melbourne,Australia,15.47,4/8/2022
+QR7416,Qatar Airways,Hamad International,Doha,Qatar,12:34 AM,Suvarnabhumi,Bangkok,Thailand,20.86,3/6/2022
+WN2879,Southwest Airlines,Los Angeles International,Los Angeles,USA,2:18 AM,San Francisco International,San Francisco,USA,5.19,5/14/2022
+AV7854,Avianca,El Dorado International,Bogotá,Colombia,2:43 PM,Chhatrapati Shivaji International,Mumbai,India,7.53,4/12/2022
+LH6417,Lufthansa,Frankfurt Airport,Frankfurt,Germany,3:06 PM,Ministro Pistarini International,Buenos Aires,Argentina,10.67,7/19/2022
+KL5073,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,10:28 PM,Benito Juárez International,Mexico City,Mexico,17.22,8/29/2022
+AV2122,Avianca,El Dorado International,Bogotá,Colombia,6:36 AM,O'Hare International,Chicago,USA,12.42,9/10/2022
+SQ9723,Singapore Airlines,Changi,Singapore,Singapore,4:32 AM,Munich Airport,Munich,Germany,23.03,1/26/2022
+SQ8334,Singapore Airlines,Changi,Singapore,Singapore,3:50 PM,Beijing Capital International,Beijing,China,1.35,4/14/2022
+AI1679,Air India,Indira Gandhi International,Delhi,India,12:52 PM,Chhatrapati Shivaji International,Mumbai,India,1.84,7/23/2022
+NZ4960,Air New Zealand,Auckland Airport,Auckland,New Zealand,11:30 PM,Sydney Airport,Sydney,Australia,23.04,12/12/2022
+NZ7779,Air New Zealand,Auckland Airport,Auckland,New Zealand,4:01 PM,Sydney Airport,Sydney,Australia,13.94,1/11/2022
+CX7861,Cathay Pacific,Hong Kong International,Hong Kong,China,12:55 PM,Changi,Singapore,Singapore,17.45,8/21/2022
+QR5497,Qatar Airways,Hamad International,Doha,Qatar,10:00 PM,Bole International,Addis Ababa,Ethiopia,23.07,8/11/2022
+AM9204,Aeroméxico,Benito Juárez International,Mexico City,Mexico,9:51 AM,O'Hare International,Chicago,USA,15.72,10/28/2022
+ET9838,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,12:39 PM,Hamad International,Doha,Qatar,21.45,6/21/2022
+AI3145,Air India,Indira Gandhi International,Delhi,India,4:35 AM,Chhatrapati Shivaji International,Mumbai,India,8.98,12/30/2022
+AC8696,Air Canada,Toronto Pearson,Toronto,Canada,8:04 PM,John F. Kennedy International,New York,USA,17.54,7/26/2022
+AV9484,Avianca,El Dorado International,Bogotá,Colombia,10:48 PM,O'Hare International,Chicago,USA,20.85,5/1/2022
+QR6930,Qatar Airways,Hamad International,Doha,Qatar,7:57 AM,Charles de Gaulle,Paris,France,12.44,6/13/2022
+LH5129,Lufthansa,Frankfurt Airport,Frankfurt,Germany,8:40 PM,Stockholm Arlanda,Stockholm,Sweden,5.58,6/23/2022
+BA7384,British Airways,Heathrow,London,UK,9:18 PM,Charles de Gaulle,Paris,France,21.92,10/22/2022
+AA2486,American Airlines,John F. Kennedy International,New York,USA,6:36 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,9.05,8/22/2022
+AZ7631,Alitalia,Leonardo da Vinci International,Rome,Italy,6:20 AM,Charles de Gaulle,Paris,France,6.05,11/24/2022
+DL3726,Delta Air Lines,John F. Kennedy International,New York,USA,11:02 AM,Miami International,Miami,USA,15.47,3/1/2022
+AI2709,Air India,Indira Gandhi International,Delhi,India,4:08 PM,Chhatrapati Shivaji International,Mumbai,India,8.59,1/18/2022
+AV4290,Avianca,El Dorado International,Bogotá,Colombia,7:24 PM,O'Hare International,Chicago,USA,21.44,4/19/2022
+AV5379,Avianca,El Dorado International,Bogotá,Colombia,1:21 PM,Jorge Chávez International,Lima,Peru,11.85,5/9/2022
+LH3202,Lufthansa,Frankfurt Airport,Frankfurt,Germany,4:44 PM,Charles de Gaulle,Paris,France,11.64,10/26/2022
+UA9619,United Airlines,Los Angeles International,Los Angeles,USA,11:27 PM,San Francisco International,San Francisco,USA,16.27,7/25/2022
+AC1080,Air Canada,Toronto Pearson,Toronto,Canada,9:38 PM,O'Hare International,Chicago,USA,18.45,8/27/2022
+CX5558,Cathay Pacific,Hong Kong International,Hong Kong,China,7:14 AM,Indira Gandhi International,Delhi,India,19.92,8/19/2022
+WN9434,Southwest Airlines,Los Angeles International,Los Angeles,USA,8:50 PM,San Francisco International,San Francisco,USA,6.93,3/30/2022
+AA4979,American Airlines,John F. Kennedy International,New York,USA,6:31 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,4.43,11/3/2022
+AV3392,Avianca,El Dorado International,Bogotá,Colombia,2:51 AM,O'Hare International,Chicago,USA,15.84,11/13/2022
+IB4707,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,12:23 AM,Charles de Gaulle,Paris,France,14.97,1/21/2022
+SK1074,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,7:38 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,3.66,10/23/2022
+TG6875,Thai Airways,Suvarnabhumi,Bangkok,Thailand,1:28 PM,Changi,Singapore,Singapore,12.7,2/4/2022
+CX7920,Cathay Pacific,Hong Kong International,Hong Kong,China,5:40 PM,Dubai International,Dubai,UAE,5.36,10/14/2022
+IB1779,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,4:03 PM,Copenhagen Airport,Copenhagen,Denmark,7.17,6/21/2022
+SA5534,South African Airways,O.R. Tambo International,Johannesburg,South Africa,3:27 PM,Charles de Gaulle,Paris,France,16.92,5/22/2022
+NZ4960,Air New Zealand,Auckland Airport,Auckland,New Zealand,2:52 PM,Sydney Airport,Sydney,Australia,5.25,8/21/2022
+QR4556,Qatar Airways,Hamad International,Doha,Qatar,6:26 PM,Bole International,Addis Ababa,Ethiopia,16.07,12/6/2022
+AC3285,Air Canada,Toronto Pearson,Toronto,Canada,2:22 PM,John F. Kennedy International,New York,USA,13.26,6/29/2022
+QR9657,Qatar Airways,Hamad International,Doha,Qatar,6:47 PM,Jomo Kenyatta International,Nairobi,Kenya,16.56,8/31/2022
+LH7040,Lufthansa,Frankfurt Airport,Frankfurt,Germany,9:28 PM,Charles de Gaulle,Paris,France,21.1,3/14/2022
+WN7709,Southwest Airlines,Los Angeles International,Los Angeles,USA,2:50 PM,San Francisco International,San Francisco,USA,18.14,3/25/2022
+AC1726,Air Canada,Toronto Pearson,Toronto,Canada,9:13 AM,Hamad International,Doha,Qatar,10.91,7/6/2022
+SA7408,South African Airways,O.R. Tambo International,Johannesburg,South Africa,12:19 PM,Frankfurt Airport,Frankfurt,Germany,18.65,10/3/2022
+CX1637,Cathay Pacific,Hong Kong International,Hong Kong,China,5:33 PM,Changi,Singapore,Singapore,15.79,9/1/2022
+AM5743,Aeroméxico,Benito Juárez International,Mexico City,Mexico,10:50 PM,Jomo Kenyatta International,Nairobi,Kenya,11.11,7/18/2022
+WN1940,Southwest Airlines,Los Angeles International,Los Angeles,USA,12:49 PM,O'Hare International,Chicago,USA,8.53,5/30/2022
+SK9022,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,6:51 AM,Charles de Gaulle,Paris,France,14.7,3/4/2022
+AM6158,Aeroméxico,Benito Juárez International,Mexico City,Mexico,1:36 AM,Los Angeles International,Los Angeles,USA,16.48,11/7/2022
+SA8401,South African Airways,O.R. Tambo International,Johannesburg,South Africa,11:53 PM,Charles de Gaulle,Paris,France,15.03,5/10/2022
+LA4953,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,9:09 AM,Ministro Pistarini International,Buenos Aires,Argentina,17.11,11/5/2022
+NH2177,All Nippon Airways,Haneda,Tokyo,Japan,12:26 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,13.63,10/6/2022
+LA1118,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,6:38 AM,Ministro Pistarini International,Buenos Aires,Argentina,23.8,8/28/2022
+AF1830,Air France,Charles de Gaulle,Paris,France,1:07 PM,Frankfurt Airport,Frankfurt,Germany,2.05,6/17/2022
+LH6321,Lufthansa,Frankfurt Airport,Frankfurt,Germany,4:09 PM,Vienna International,Vienna,Austria,17.8,7/11/2022
+SQ8046,Singapore Airlines,Changi,Singapore,Singapore,5:19 AM,Haneda,Tokyo,Japan,16.05,3/2/2022
+ET6234,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,5:13 PM,Hamad International,Doha,Qatar,18.67,5/7/2022
+IB4805,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,6:23 PM,Cairo International,Cairo,Egypt,10.9,1/3/2022
+AI8395,Air India,Indira Gandhi International,Delhi,India,10:16 AM,Beijing Capital International,Beijing,China,15.97,3/1/2022
+QF9426,Qantas,Sydney Airport,Sydney,Australia,4:25 AM,Brisbane Airport,Brisbane,Australia,23.4,8/17/2022
+SA7408,South African Airways,O.R. Tambo International,Johannesburg,South Africa,9:04 AM,Frankfurt Airport,Frankfurt,Germany,7.99,8/16/2022
+AA4462,American Airlines,John F. Kennedy International,New York,USA,9:14 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,7.46,3/3/2022
+SA6582,South African Airways,O.R. Tambo International,Johannesburg,South Africa,10:47 PM,Charles de Gaulle,Paris,France,10.86,10/31/2022
+SA2806,South African Airways,O.R. Tambo International,Johannesburg,South Africa,3:59 PM,Charles de Gaulle,Paris,France,1.21,3/5/2022
+UA7147,United Airlines,Los Angeles International,Los Angeles,USA,11:53 AM,San Francisco International,San Francisco,USA,2.74,3/2/2022
+BA2359,British Airways,Heathrow,London,UK,3:46 AM,Charles de Gaulle,Paris,France,16.58,6/15/2022
+BA3006,British Airways,Heathrow,London,UK,6:30 PM,Charles de Gaulle,Paris,France,8.1,9/29/2022
+CX4972,Cathay Pacific,Hong Kong International,Hong Kong,China,12:56 AM,Melbourne Airport,Melbourne,Australia,1.71,9/7/2022
+KL5073,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,12:08 AM,Benito Juárez International,Mexico City,Mexico,14.86,6/24/2022
+NZ5311,Air New Zealand,Auckland Airport,Auckland,New Zealand,10:55 PM,Sydney Airport,Sydney,Australia,2.77,12/28/2022
+SQ3260,Singapore Airlines,Changi,Singapore,Singapore,2:52 AM,Beijing Capital International,Beijing,China,7.59,11/3/2022
+IB9356,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,8:29 PM,Charles de Gaulle,Paris,France,4.77,10/13/2022
+QF4544,Qantas,Sydney Airport,Sydney,Australia,11:01 AM,Melbourne Airport,Melbourne,Australia,23.3,5/3/2022
+ET2520,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,12:44 AM,Hamad International,Doha,Qatar,4.9,2/19/2022
+LH3297,Lufthansa,Frankfurt Airport,Frankfurt,Germany,8:02 PM,Charles de Gaulle,Paris,France,18.86,10/12/2022
+KE8581,Korean Air,Incheon International,Seoul,South Korea,7:23 AM,Suvarnabhumi,Bangkok,Thailand,16.42,3/5/2022
+AV5663,Avianca,El Dorado International,Bogotá,Colombia,6:07 AM,O'Hare International,Chicago,USA,5.69,10/23/2022
+NH9885,All Nippon Airways,Haneda,Tokyo,Japan,6:15 AM,Incheon International,Seoul,South Korea,4.05,12/28/2022
+DL7381,Delta Air Lines,John F. Kennedy International,New York,USA,6:22 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,11.49,2/17/2022
+QR4556,Qatar Airways,Hamad International,Doha,Qatar,9:21 AM,Bole International,Addis Ababa,Ethiopia,4.41,5/13/2022
+KL8615,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,6:35 AM,Frankfurt Airport,Frankfurt,Germany,13.7,11/28/2022
+AA7448,American Airlines,John F. Kennedy International,New York,USA,2:06 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,8.38,7/29/2022
+KL7602,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5:56 PM,Charles de Gaulle,Paris,France,10.5,2/17/2022
+DL5812,Delta Air Lines,John F. Kennedy International,New York,USA,6:39 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,17.49,3/26/2022
+SA2908,South African Airways,O.R. Tambo International,Johannesburg,South Africa,1:39 PM,Charles de Gaulle,Paris,France,9.96,9/15/2022
+AF2239,Air France,Charles de Gaulle,Paris,France,5:47 PM,Frankfurt Airport,Frankfurt,Germany,14.38,8/17/2022
+QR7262,Qatar Airways,Hamad International,Doha,Qatar,10:35 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,12.61,4/13/2022
+KL3748,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,12:30 PM,San Francisco International,San Francisco,USA,16.48,10/15/2022
+AI5363,Air India,Indira Gandhi International,Delhi,India,6:03 PM,Chhatrapati Shivaji International,Mumbai,India,8.21,4/4/2022
+LA5725,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,2:28 PM,Denver International,Denver,USA,20.16,6/17/2022
+AZ3803,Alitalia,Leonardo da Vinci International,Rome,Italy,3:41 PM,Charles de Gaulle,Paris,France,5.9,7/15/2022
+SK1975,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,5:54 PM,Frankfurt Airport,Frankfurt,Germany,5.93,2/8/2022
+IB7381,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,11:22 PM,Charles de Gaulle,Paris,France,9.27,4/5/2022
+UA6425,United Airlines,Los Angeles International,Los Angeles,USA,12:46 AM,San Francisco International,San Francisco,USA,11.7,4/1/2022
+SA8121,South African Airways,O.R. Tambo International,Johannesburg,South Africa,8:50 PM,Charles de Gaulle,Paris,France,9.86,3/12/2022
+LA9846,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,6:00 PM,Ministro Pistarini International,Buenos Aires,Argentina,2.53,5/29/2022
+SK5197,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,3:12 AM,Vienna International,Vienna,Austria,12.02,10/21/2022
+KL7531,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,9:30 PM,Charles de Gaulle,Paris,France,6.95,4/9/2022
+AV9896,Avianca,El Dorado International,Bogotá,Colombia,1:51 AM,Cape Town International,Cape Town,South Africa,2.36,1/14/2022
+AV8838,Avianca,El Dorado International,Bogotá,Colombia,8:42 AM,O'Hare International,Chicago,USA,18.24,3/15/2022
+KL2846,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,7:26 AM,Heathrow,London,UK,3.04,8/2/2022
+SK4970,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,6:36 AM,Charles de Gaulle,Paris,France,14.28,9/26/2022
+DL8564,Delta Air Lines,John F. Kennedy International,New York,USA,12:01 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,7.21,9/1/2022
+LA4744,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,12:13 PM,Ministro Pistarini International,Buenos Aires,Argentina,22.26,4/24/2022
+TG6514,Thai Airways,Suvarnabhumi,Bangkok,Thailand,11:56 AM,Changi,Singapore,Singapore,9.53,4/25/2022
+BA6869,British Airways,Heathrow,London,UK,7:24 AM,Charles de Gaulle,Paris,France,7.67,3/20/2022
+UA6425,United Airlines,Los Angeles International,Los Angeles,USA,9:54 PM,San Francisco International,San Francisco,USA,6.8,12/4/2022
+UA7982,United Airlines,Los Angeles International,Los Angeles,USA,11:11 PM,San Francisco International,San Francisco,USA,21.7,1/31/2022
+AI6849,Air India,Indira Gandhi International,Delhi,India,7:09 PM,Chhatrapati Shivaji International,Mumbai,India,4.38,11/15/2022
+QF1539,Qantas,Sydney Airport,Sydney,Australia,4:30 AM,Melbourne Airport,Melbourne,Australia,18.36,7/17/2022
+AC6909,Air Canada,Toronto Pearson,Toronto,Canada,6:30 PM,John F. Kennedy International,New York,USA,2.79,1/5/2022
+SK3905,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,10:38 AM,Charles de Gaulle,Paris,France,19.42,6/25/2022
+AZ4962,Alitalia,Leonardo da Vinci International,Rome,Italy,10:17 AM,Charles de Gaulle,Paris,France,12.31,8/7/2022
+LA7080,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,4:24 PM,Ministro Pistarini International,Buenos Aires,Argentina,21.79,5/11/2022
+NZ2165,Air New Zealand,Auckland Airport,Auckland,New Zealand,8:04 AM,Sydney Airport,Sydney,Australia,13.08,10/28/2022
+QR2546,Qatar Airways,Hamad International,Doha,Qatar,9:23 AM,Bole International,Addis Ababa,Ethiopia,9.94,3/8/2022
+TG9073,Thai Airways,Suvarnabhumi,Bangkok,Thailand,2:57 AM,Changi,Singapore,Singapore,23.15,12/23/2022
+TG8325,Thai Airways,Suvarnabhumi,Bangkok,Thailand,10:55 PM,Changi,Singapore,Singapore,5.67,8/11/2022
+UA1667,United Airlines,Los Angeles International,Los Angeles,USA,12:33 AM,San Francisco International,San Francisco,USA,10.79,8/6/2022
+AA6481,American Airlines,John F. Kennedy International,New York,USA,8:50 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,11.05,8/2/2022
+SQ2855,Singapore Airlines,Changi,Singapore,Singapore,6:06 PM,Beijing Capital International,Beijing,China,9.1,2/14/2022
+WN4007,Southwest Airlines,Los Angeles International,Los Angeles,USA,7:19 AM,San Francisco International,San Francisco,USA,15.57,12/24/2022
+BA3224,British Airways,Heathrow,London,UK,10:05 PM,Hamad International,Doha,Qatar,17.09,1/29/2022
+CX3481,Cathay Pacific,Hong Kong International,Hong Kong,China,5:41 AM,Dubai International,Dubai,UAE,22.4,3/8/2022
+EK2830,Emirates,Dubai International,Dubai,UAE,11:28 PM,Chhatrapati Shivaji International,Mumbai,India,2.22,10/2/2022
+WN3368,Southwest Airlines,Los Angeles International,Los Angeles,USA,5:07 PM,San Francisco International,San Francisco,USA,13.38,2/19/2022
+EK8571,Emirates,Dubai International,Dubai,UAE,10:33 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,10.86,9/13/2022
+QR8922,Qatar Airways,Hamad International,Doha,Qatar,4:33 PM,Charles de Gaulle,Paris,France,20.16,10/17/2022
+AF6128,Air France,Charles de Gaulle,Paris,France,9:11 PM,Munich Airport,Munich,Germany,12.52,11/15/2022
+KL4848,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,1:45 PM,Charles de Gaulle,Paris,France,20.92,5/25/2022
+AF5551,Air France,Charles de Gaulle,Paris,France,1:05 PM,Ministro Pistarini International,Buenos Aires,Argentina,7.83,1/27/2022
+AF1519,Air France,Charles de Gaulle,Paris,France,1:05 AM,Cairo International,Cairo,Egypt,18.61,3/1/2022
+QF6609,Qantas,Sydney Airport,Sydney,Australia,10:54 PM,Melbourne Airport,Melbourne,Australia,17.66,11/29/2022
+AV4922,Avianca,El Dorado International,Bogotá,Colombia,8:24 PM,Sydney Airport,Sydney,Australia,8.8,9/12/2022
+QR7949,Qatar Airways,Hamad International,Doha,Qatar,10:55 AM,Jomo Kenyatta International,Nairobi,Kenya,18.53,7/5/2022
+UA3257,United Airlines,Los Angeles International,Los Angeles,USA,7:11 PM,San Francisco International,San Francisco,USA,12.06,4/1/2022
+BA4091,British Airways,Heathrow,London,UK,8:27 AM,Charles de Gaulle,Paris,France,6.0,11/24/2022
+NZ6282,Air New Zealand,Auckland Airport,Auckland,New Zealand,5:23 AM,Sydney Airport,Sydney,Australia,14.07,3/21/2022
+WN2114,Southwest Airlines,Los Angeles International,Los Angeles,USA,6:05 PM,San Francisco International,San Francisco,USA,14.64,8/13/2022
+SK9251,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,2:15 AM,Charles de Gaulle,Paris,France,4.42,3/31/2022
+NH4113,All Nippon Airways,Haneda,Tokyo,Japan,2:24 AM,Incheon International,Seoul,South Korea,22.09,10/25/2022
+WN5923,Southwest Airlines,Los Angeles International,Los Angeles,USA,9:15 AM,San Francisco International,San Francisco,USA,3.24,6/12/2022
+KE3006,Korean Air,Incheon International,Seoul,South Korea,5:03 PM,Haneda,Tokyo,Japan,19.33,12/7/2022
+AA1114,American Airlines,John F. Kennedy International,New York,USA,9:10 AM,Toronto Pearson,Toronto,Canada,17.85,11/7/2022
+CX9264,Cathay Pacific,Hong Kong International,Hong Kong,China,5:09 PM,Changi,Singapore,Singapore,6.53,1/3/2022
+ET8142,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,6:39 PM,Chhatrapati Shivaji International,Mumbai,India,20.25,10/20/2022
+DL4345,Delta Air Lines,John F. Kennedy International,New York,USA,8:56 PM,Copenhagen Airport,Copenhagen,Denmark,15.56,3/29/2022
+QF1329,Qantas,Sydney Airport,Sydney,Australia,9:02 PM,Melbourne Airport,Melbourne,Australia,4.01,9/24/2022
+LA2192,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,3:02 AM,Chhatrapati Shivaji International,Mumbai,India,23.18,12/13/2022
+BA4087,British Airways,Heathrow,London,UK,3:20 PM,Charles de Gaulle,Paris,France,18.63,4/29/2022
+AC7732,Air Canada,Toronto Pearson,Toronto,Canada,3:32 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,5.67,6/12/2022
+SQ7992,Singapore Airlines,Changi,Singapore,Singapore,9:57 PM,Brisbane Airport,Brisbane,Australia,6.2,11/19/2022
+SQ9635,Singapore Airlines,Changi,Singapore,Singapore,7:25 PM,Beijing Capital International,Beijing,China,13.51,9/9/2022
+AZ9888,Alitalia,Leonardo da Vinci International,Rome,Italy,8:26 AM,Arturo Merino Benítez International,Santiago,Chile,18.39,8/24/2022
+NZ9559,Air New Zealand,Auckland Airport,Auckland,New Zealand,6:33 AM,Cape Town International,Cape Town,South Africa,12.39,6/30/2022
+SA5492,South African Airways,O.R. Tambo International,Johannesburg,South Africa,1:28 AM,Bole International,Addis Ababa,Ethiopia,22.13,6/21/2022
+BA1442,British Airways,Heathrow,London,UK,3:58 AM,Charles de Gaulle,Paris,France,2.74,5/4/2022
+AF3915,Air France,Charles de Gaulle,Paris,France,6:54 PM,Frankfurt Airport,Frankfurt,Germany,21.41,4/20/2022
+SA9162,South African Airways,O.R. Tambo International,Johannesburg,South Africa,7:44 AM,Charles de Gaulle,Paris,France,18.76,9/24/2022
+IB2377,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,7:36 PM,Zurich Airport,Zurich,Switzerland,16.36,9/13/2022
+LA8240,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,10:23 AM,Toronto Pearson,Toronto,Canada,18.98,3/26/2022
+LA8666,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,12:51 PM,Ministro Pistarini International,Buenos Aires,Argentina,22.91,4/13/2022
+QF8693,Qantas,Sydney Airport,Sydney,Australia,9:03 PM,Melbourne Airport,Melbourne,Australia,12.14,3/10/2022
+AI7588,Air India,Indira Gandhi International,Delhi,India,4:54 AM,Chhatrapati Shivaji International,Mumbai,India,4.13,6/9/2022
+AZ1726,Alitalia,Leonardo da Vinci International,Rome,Italy,4:36 AM,Frankfurt Airport,Frankfurt,Germany,10.28,10/18/2022
+NH9411,All Nippon Airways,Haneda,Tokyo,Japan,1:21 PM,Incheon International,Seoul,South Korea,1.38,1/6/2022
+SK9931,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,7:17 PM,Charles de Gaulle,Paris,France,11.81,11/14/2022
+QR4989,Qatar Airways,Hamad International,Doha,Qatar,1:50 AM,Bole International,Addis Ababa,Ethiopia,20.29,8/15/2022
+SA5934,South African Airways,O.R. Tambo International,Johannesburg,South Africa,7:35 PM,Charles de Gaulle,Paris,France,21.64,12/30/2022
+UA1486,United Airlines,Los Angeles International,Los Angeles,USA,10:29 AM,San Francisco International,San Francisco,USA,4.14,3/29/2022
+QF8539,Qantas,Sydney Airport,Sydney,Australia,2:21 AM,Incheon International,Seoul,South Korea,10.17,9/6/2022
+QR6570,Qatar Airways,Hamad International,Doha,Qatar,4:20 AM,Kuala Lumpur International,Kuala Lumpur,Malaysia,4.59,7/18/2022
+SK4886,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,5:23 PM,Charles de Gaulle,Paris,France,19.99,6/4/2022
+BA3914,British Airways,Heathrow,London,UK,3:06 AM,Charles de Gaulle,Paris,France,2.82,7/27/2022
+BA8137,British Airways,Heathrow,London,UK,1:35 AM,Charles de Gaulle,Paris,France,12.29,11/5/2022
+AZ7631,Alitalia,Leonardo da Vinci International,Rome,Italy,3:47 AM,Charles de Gaulle,Paris,France,6.54,8/22/2022
+AZ7290,Alitalia,Leonardo da Vinci International,Rome,Italy,4:13 PM,Charles de Gaulle,Paris,France,17.12,6/17/2022
+WN2544,Southwest Airlines,Los Angeles International,Los Angeles,USA,2:26 PM,San Francisco International,San Francisco,USA,5.84,3/11/2022
+LH3929,Lufthansa,Frankfurt Airport,Frankfurt,Germany,1:28 PM,Munich Airport,Munich,Germany,23.98,10/15/2022
+AF4079,Air France,Charles de Gaulle,Paris,France,10:03 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,3.36,2/13/2022
+LH6057,Lufthansa,Frankfurt Airport,Frankfurt,Germany,12:17 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,13.04,12/19/2022
+AC6293,Air Canada,Toronto Pearson,Toronto,Canada,6:37 AM,John F. Kennedy International,New York,USA,16.85,7/1/2022
+AZ7021,Alitalia,Leonardo da Vinci International,Rome,Italy,6:13 AM,Charles de Gaulle,Paris,France,2.61,10/22/2022
+AV9505,Avianca,El Dorado International,Bogotá,Colombia,12:20 PM,O'Hare International,Chicago,USA,8.21,3/20/2022
+QR9225,Qatar Airways,Hamad International,Doha,Qatar,3:14 AM,Bole International,Addis Ababa,Ethiopia,17.4,2/24/2022
+EK5416,Emirates,Dubai International,Dubai,UAE,10:52 PM,Hamad International,Doha,Qatar,15.89,9/9/2022
+QR7618,Qatar Airways,Hamad International,Doha,Qatar,8:09 PM,Bole International,Addis Ababa,Ethiopia,1.09,3/28/2022
+BA9706,British Airways,Heathrow,London,UK,12:47 AM,Charles de Gaulle,Paris,France,15.58,12/7/2022
+SQ5851,Singapore Airlines,Changi,Singapore,Singapore,8:04 PM,Hamad International,Doha,Qatar,15.85,3/26/2022
+LA4242,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,1:25 PM,Ministro Pistarini International,Buenos Aires,Argentina,9.82,10/28/2022
+NZ2363,Air New Zealand,Auckland Airport,Auckland,New Zealand,11:42 PM,Sydney Airport,Sydney,Australia,9.13,6/21/2022
+EK8570,Emirates,Dubai International,Dubai,UAE,3:43 PM,Hamad International,Doha,Qatar,18.37,6/8/2022
+QF2246,Qantas,Sydney Airport,Sydney,Australia,9:39 PM,Chhatrapati Shivaji International,Mumbai,India,22.38,5/5/2022
+EK9484,Emirates,Dubai International,Dubai,UAE,9:53 PM,Hamad International,Doha,Qatar,17.07,6/18/2022
+NH1801,All Nippon Airways,Haneda,Tokyo,Japan,1:15 AM,Incheon International,Seoul,South Korea,12.73,4/12/2022
+KE5983,Korean Air,Incheon International,Seoul,South Korea,2:28 AM,Haneda,Tokyo,Japan,19.47,1/3/2022
+NZ8863,Air New Zealand,Auckland Airport,Auckland,New Zealand,7:27 PM,Melbourne Airport,Melbourne,Australia,16.23,7/30/2022
+SQ8804,Singapore Airlines,Changi,Singapore,Singapore,4:04 PM,Beijing Capital International,Beijing,China,8.69,11/15/2022
+DL5696,Delta Air Lines,John F. Kennedy International,New York,USA,9:01 PM,Leonardo da Vinci International,Rome,Italy,2.51,9/22/2022
+IB5378,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,6:34 AM,Charles de Gaulle,Paris,France,11.65,2/13/2022
+LH9617,Lufthansa,Frankfurt Airport,Frankfurt,Germany,7:22 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,15.73,3/24/2022
+DL3425,Delta Air Lines,John F. Kennedy International,New York,USA,11:31 PM,Logan International,Boston,USA,14.41,8/22/2022
+LA7059,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,11:46 AM,Los Angeles International,Los Angeles,USA,23.44,6/16/2022
+KE8507,Korean Air,Incheon International,Seoul,South Korea,1:42 AM,Haneda,Tokyo,Japan,8.34,1/7/2022
+BA4680,British Airways,Heathrow,London,UK,1:18 PM,Charles de Gaulle,Paris,France,2.63,10/5/2022
+KL3479,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,6:00 AM,Charles de Gaulle,Paris,France,10.4,9/19/2022
+NH2293,All Nippon Airways,Haneda,Tokyo,Japan,5:01 PM,Incheon International,Seoul,South Korea,21.16,9/29/2022
+AF5655,Air France,Charles de Gaulle,Paris,France,1:02 AM,Bole International,Addis Ababa,Ethiopia,19.61,4/27/2022
+DL5104,Delta Air Lines,John F. Kennedy International,New York,USA,12:31 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,3.37,11/21/2022
+AV5598,Avianca,El Dorado International,Bogotá,Colombia,12:35 PM,O'Hare International,Chicago,USA,3.91,5/29/2022
+IB3864,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,8:40 AM,Charles de Gaulle,Paris,France,15.67,4/18/2022
+QR1765,Qatar Airways,Hamad International,Doha,Qatar,1:08 PM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,17.48,7/26/2022
+SA7016,South African Airways,O.R. Tambo International,Johannesburg,South Africa,12:08 AM,Arturo Merino Benítez International,Santiago,Chile,1.28,2/20/2022
+AV1456,Avianca,El Dorado International,Bogotá,Colombia,9:47 PM,Dallas/Fort Worth International,Dallas,USA,1.22,6/4/2022
+LA9817,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,11:30 PM,Toronto Pearson,Toronto,Canada,13.13,12/14/2022
+NZ2363,Air New Zealand,Auckland Airport,Auckland,New Zealand,9:03 PM,Sydney Airport,Sydney,Australia,15.73,9/12/2022
+BA8137,British Airways,Heathrow,London,UK,3:29 PM,Charles de Gaulle,Paris,France,9.35,12/27/2022
+SK1448,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,9:32 PM,Melbourne Airport,Melbourne,Australia,20.38,7/26/2022
+DL9517,Delta Air Lines,John F. Kennedy International,New York,USA,8:05 AM,Logan International,Boston,USA,5.77,4/1/2022
+AI5164,Air India,Indira Gandhi International,Delhi,India,4:36 PM,Chhatrapati Shivaji International,Mumbai,India,19.21,11/12/2022
+IB5291,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,3:13 PM,Incheon International,Seoul,South Korea,20.29,7/6/2022
+EK5772,Emirates,Dubai International,Dubai,UAE,8:47 AM,Hamad International,Doha,Qatar,15.79,10/20/2022
+AM8781,Aeroméxico,Benito Juárez International,Mexico City,Mexico,12:35 PM,O'Hare International,Chicago,USA,15.55,1/12/2022
+SK4312,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,10:29 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,13.58,9/29/2022
+ET4228,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,9:45 PM,Hamad International,Doha,Qatar,12.51,6/25/2022
+KL6376,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5:39 AM,Zurich Airport,Zurich,Switzerland,11.4,6/26/2022
+QR6001,Qatar Airways,Hamad International,Doha,Qatar,10:36 PM,Bole International,Addis Ababa,Ethiopia,12.17,3/17/2022
+NH9125,All Nippon Airways,Haneda,Tokyo,Japan,2:33 PM,Incheon International,Seoul,South Korea,9.76,1/19/2022
+KL5385,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,12:31 AM,Charles de Gaulle,Paris,France,5.1,4/3/2022
+AA1385,American Airlines,John F. Kennedy International,New York,USA,2:09 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,7.56,10/22/2022
+SK1135,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,7:28 PM,Vienna International,Vienna,Austria,13.33,10/16/2022
+AF1380,Air France,Charles de Gaulle,Paris,France,7:49 AM,Frankfurt Airport,Frankfurt,Germany,15.3,7/10/2022
+NZ1091,Air New Zealand,Auckland Airport,Auckland,New Zealand,12:04 AM,Sydney Airport,Sydney,Australia,14.02,7/12/2022
+CX7861,Cathay Pacific,Hong Kong International,Hong Kong,China,4:48 AM,Changi,Singapore,Singapore,7.02,5/29/2022
+UA9950,United Airlines,Los Angeles International,Los Angeles,USA,7:37 AM,San Francisco International,San Francisco,USA,13.78,10/29/2022
+BA7257,British Airways,Heathrow,London,UK,8:14 AM,Charles de Gaulle,Paris,France,16.85,11/3/2022
+UA6626,United Airlines,Los Angeles International,Los Angeles,USA,9:42 AM,San Francisco International,San Francisco,USA,1.95,10/7/2022
+LH6949,Lufthansa,Frankfurt Airport,Frankfurt,Germany,10:07 PM,Charles de Gaulle,Paris,France,2.94,1/18/2022
+SQ6295,Singapore Airlines,Changi,Singapore,Singapore,12:00 AM,Beijing Capital International,Beijing,China,14.04,12/16/2022
+AM2109,Aeroméxico,Benito Juárez International,Mexico City,Mexico,3:19 AM,Dallas/Fort Worth International,Dallas,USA,19.88,2/15/2022
+BA8830,British Airways,Heathrow,London,UK,9:02 PM,Copenhagen Airport,Copenhagen,Denmark,11.37,5/8/2022
+DL1765,Delta Air Lines,John F. Kennedy International,New York,USA,6:12 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,16.08,9/20/2022
+AZ6840,Alitalia,Leonardo da Vinci International,Rome,Italy,8:32 AM,Copenhagen Airport,Copenhagen,Denmark,13.83,8/6/2022
+NH1897,All Nippon Airways,Haneda,Tokyo,Japan,8:07 AM,Incheon International,Seoul,South Korea,13.21,6/17/2022
+LH7515,Lufthansa,Frankfurt Airport,Frankfurt,Germany,7:55 PM,Charles de Gaulle,Paris,France,10.81,5/15/2022
+LH5700,Lufthansa,Frankfurt Airport,Frankfurt,Germany,6:48 AM,Charles de Gaulle,Paris,France,10.31,6/24/2022
+AA7485,American Airlines,John F. Kennedy International,New York,USA,4:33 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,2.71,8/4/2022
+AF5181,Air France,Charles de Gaulle,Paris,France,8:52 PM,Frankfurt Airport,Frankfurt,Germany,6.97,11/9/2022
+KL5867,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,9:39 AM,Frankfurt Airport,Frankfurt,Germany,6.95,2/8/2022
+IB7103,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5:01 PM,Charles de Gaulle,Paris,France,14.53,6/1/2022
+AA2358,American Airlines,John F. Kennedy International,New York,USA,8:39 AM,Vancouver International,Vancouver,Canada,10.88,3/4/2022
+NH3402,All Nippon Airways,Haneda,Tokyo,Japan,12:32 AM,Incheon International,Seoul,South Korea,8.53,10/7/2022
+SQ7791,Singapore Airlines,Changi,Singapore,Singapore,8:44 AM,Beijing Capital International,Beijing,China,13.92,5/12/2022
+LA3470,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,4:52 PM,Ministro Pistarini International,Buenos Aires,Argentina,1.7,12/4/2022
+NH8056,All Nippon Airways,Haneda,Tokyo,Japan,6:20 AM,Changi,Singapore,Singapore,9.49,10/8/2022
+IB2236,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,10:07 AM,Charles de Gaulle,Paris,France,20.12,1/22/2022
+QF7248,Qantas,Sydney Airport,Sydney,Australia,8:13 AM,Beijing Capital International,Beijing,China,13.6,8/25/2022
+SA4674,South African Airways,O.R. Tambo International,Johannesburg,South Africa,7:55 PM,Charles de Gaulle,Paris,France,10.02,6/20/2022
+CX1720,Cathay Pacific,Hong Kong International,Hong Kong,China,9:48 PM,Changi,Singapore,Singapore,6.68,5/6/2022
+BA4142,British Airways,Heathrow,London,UK,6:07 AM,Charles de Gaulle,Paris,France,6.52,12/2/2022
+QR9021,Qatar Airways,Hamad International,Doha,Qatar,1:28 PM,Bole International,Addis Ababa,Ethiopia,1.38,4/19/2022
+AF5963,Air France,Charles de Gaulle,Paris,France,8:40 PM,Munich Airport,Munich,Germany,18.16,8/15/2022
+SQ5679,Singapore Airlines,Changi,Singapore,Singapore,8:05 AM,Beijing Capital International,Beijing,China,5.38,9/16/2022
+BA2476,British Airways,Heathrow,London,UK,6:35 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,3.87,3/13/2022
+LH3115,Lufthansa,Frankfurt Airport,Frankfurt,Germany,5:55 AM,Jorge Chávez International,Lima,Peru,13.82,9/11/2022
+QR9258,Qatar Airways,Hamad International,Doha,Qatar,7:21 PM,Frankfurt Airport,Frankfurt,Germany,9.47,5/4/2022
+AV6740,Avianca,El Dorado International,Bogotá,Colombia,11:13 PM,O'Hare International,Chicago,USA,8.9,11/17/2022
+SK2916,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,10:17 AM,Charles de Gaulle,Paris,France,14.5,8/24/2022
+KE6873,Korean Air,Incheon International,Seoul,South Korea,3:57 AM,Jomo Kenyatta International,Nairobi,Kenya,4.6,4/8/2022
+AC8354,Air Canada,Toronto Pearson,Toronto,Canada,5:03 AM,John F. Kennedy International,New York,USA,21.9,5/2/2022
+AI6621,Air India,Indira Gandhi International,Delhi,India,8:23 AM,Chhatrapati Shivaji International,Mumbai,India,12.64,1/24/2022
+LA2284,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,4:18 AM,Ministro Pistarini International,Buenos Aires,Argentina,1.48,11/14/2022
+AI8523,Air India,Indira Gandhi International,Delhi,India,3:04 PM,Los Angeles International,Los Angeles,USA,16.08,8/1/2022
+LA7059,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,12:08 AM,Los Angeles International,Los Angeles,USA,15.01,3/1/2022
+SQ4474,Singapore Airlines,Changi,Singapore,Singapore,11:46 PM,Beijing Capital International,Beijing,China,8.64,4/30/2022
+ET3233,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,2:41 PM,Hamad International,Doha,Qatar,9.68,1/16/2022
+SQ1871,Singapore Airlines,Changi,Singapore,Singapore,12:21 PM,Beijing Capital International,Beijing,China,10.29,9/25/2022
+LH5462,Lufthansa,Frankfurt Airport,Frankfurt,Germany,3:52 AM,Charles de Gaulle,Paris,France,4.12,5/20/2022
+KL5867,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,11:33 PM,Frankfurt Airport,Frankfurt,Germany,21.16,5/22/2022
+AI3768,Air India,Indira Gandhi International,Delhi,India,12:32 AM,Hamad International,Doha,Qatar,17.7,10/17/2022
+AV2787,Avianca,El Dorado International,Bogotá,Colombia,5:43 AM,O'Hare International,Chicago,USA,11.92,12/15/2022
+AI5467,Air India,Indira Gandhi International,Delhi,India,1:23 PM,Incheon International,Seoul,South Korea,3.97,6/21/2022
+AA1003,American Airlines,John F. Kennedy International,New York,USA,3:31 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,16.02,2/16/2022
+AM9301,Aeroméxico,Benito Juárez International,Mexico City,Mexico,8:17 PM,O'Hare International,Chicago,USA,15.02,12/7/2022
+TG6006,Thai Airways,Suvarnabhumi,Bangkok,Thailand,1:17 PM,Changi,Singapore,Singapore,17.81,12/3/2022
+IB8590,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,7:56 AM,Kuala Lumpur International,Kuala Lumpur,Malaysia,15.12,10/21/2022
+TG4562,Thai Airways,Suvarnabhumi,Bangkok,Thailand,7:02 AM,Changi,Singapore,Singapore,8.37,2/4/2022
+NZ5223,Air New Zealand,Auckland Airport,Auckland,New Zealand,11:31 PM,Haneda,Tokyo,Japan,16.48,11/14/2022
+WN2114,Southwest Airlines,Los Angeles International,Los Angeles,USA,2:33 AM,San Francisco International,San Francisco,USA,2.8,10/22/2022
+AZ5490,Alitalia,Leonardo da Vinci International,Rome,Italy,5:06 AM,Charles de Gaulle,Paris,France,14.41,9/17/2022
+ET8142,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,11:47 PM,Chhatrapati Shivaji International,Mumbai,India,9.97,9/10/2022
+LH4752,Lufthansa,Frankfurt Airport,Frankfurt,Germany,6:35 PM,Charles de Gaulle,Paris,France,21.45,9/29/2022
+DL2404,Delta Air Lines,John F. Kennedy International,New York,USA,11:08 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,18.07,3/19/2022
+EK7843,Emirates,Dubai International,Dubai,UAE,6:53 PM,Hamad International,Doha,Qatar,19.36,7/27/2022
+BA7540,British Airways,Heathrow,London,UK,1:56 PM,Charles de Gaulle,Paris,France,11.74,5/4/2022
+UA5241,United Airlines,Los Angeles International,Los Angeles,USA,9:22 AM,San Francisco International,San Francisco,USA,2.32,6/1/2022
+NH5739,All Nippon Airways,Haneda,Tokyo,Japan,4:03 PM,Incheon International,Seoul,South Korea,23.2,5/6/2022
+ET6816,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,6:22 AM,Hamad International,Doha,Qatar,2.67,5/29/2022
+AV5015,Avianca,El Dorado International,Bogotá,Colombia,2:15 PM,John F. Kennedy International,New York,USA,9.22,8/2/2022
+NZ2195,Air New Zealand,Auckland Airport,Auckland,New Zealand,9:24 PM,Sydney Airport,Sydney,Australia,18.43,9/26/2022
+KE4081,Korean Air,Incheon International,Seoul,South Korea,9:21 AM,Haneda,Tokyo,Japan,5.52,5/14/2022
+SA3589,South African Airways,O.R. Tambo International,Johannesburg,South Africa,6:28 AM,Charles de Gaulle,Paris,France,8.73,10/13/2022
+SK3962,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,10:11 AM,Charles de Gaulle,Paris,France,23.35,1/9/2022
+QR9331,Qatar Airways,Hamad International,Doha,Qatar,10:26 AM,Bole International,Addis Ababa,Ethiopia,2.0,6/10/2022
+NH3367,All Nippon Airways,Haneda,Tokyo,Japan,6:27 AM,Incheon International,Seoul,South Korea,5.76,3/4/2022
+SQ2818,Singapore Airlines,Changi,Singapore,Singapore,5:54 AM,Beijing Capital International,Beijing,China,5.05,8/8/2022
+LA9044,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,3:43 PM,Benito Juárez International,Mexico City,Mexico,8.62,8/29/2022
+CX8226,Cathay Pacific,Hong Kong International,Hong Kong,China,4:19 PM,Incheon International,Seoul,South Korea,7.64,1/22/2022
+SQ8334,Singapore Airlines,Changi,Singapore,Singapore,4:52 AM,Beijing Capital International,Beijing,China,14.95,9/9/2022
+AA1719,American Airlines,John F. Kennedy International,New York,USA,2:39 PM,Miami International,Miami,USA,7.31,8/5/2022
+SK8185,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,1:38 AM,Leonardo da Vinci International,Rome,Italy,21.61,12/14/2022
+AI6595,Air India,Indira Gandhi International,Delhi,India,7:47 AM,Chhatrapati Shivaji International,Mumbai,India,15.01,12/4/2022
+KL2935,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,1:12 AM,Charles de Gaulle,Paris,France,4.83,4/1/2022
+BA9628,British Airways,Heathrow,London,UK,1:11 AM,Charles de Gaulle,Paris,France,17.37,12/12/2022
+BA8830,British Airways,Heathrow,London,UK,7:46 AM,Copenhagen Airport,Copenhagen,Denmark,16.95,2/25/2022
+NH6177,All Nippon Airways,Haneda,Tokyo,Japan,10:57 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,12.1,12/14/2022
+DL6641,Delta Air Lines,John F. Kennedy International,New York,USA,11:39 AM,San Francisco International,San Francisco,USA,2.56,3/5/2022
+BA3826,British Airways,Heathrow,London,UK,6:42 PM,Charles de Gaulle,Paris,France,12.67,6/1/2022
+WN6482,Southwest Airlines,Los Angeles International,Los Angeles,USA,10:25 AM,Denver International,Denver,USA,12.47,11/20/2022
+AZ3116,Alitalia,Leonardo da Vinci International,Rome,Italy,8:49 AM,Charles de Gaulle,Paris,France,3.02,4/30/2022
+WN7700,Southwest Airlines,Los Angeles International,Los Angeles,USA,12:45 AM,San Francisco International,San Francisco,USA,22.92,10/14/2022
+CX6106,Cathay Pacific,Hong Kong International,Hong Kong,China,11:53 PM,Changi,Singapore,Singapore,22.47,3/26/2022
+LA8988,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,8:20 AM,Ministro Pistarini International,Buenos Aires,Argentina,5.07,9/1/2022
+QR3784,Qatar Airways,Hamad International,Doha,Qatar,10:59 PM,Jomo Kenyatta International,Nairobi,Kenya,20.16,4/29/2022
+AM3278,Aeroméxico,Benito Juárez International,Mexico City,Mexico,3:12 AM,O'Hare International,Chicago,USA,8.95,11/19/2022
+QR3251,Qatar Airways,Hamad International,Doha,Qatar,2:42 PM,Bole International,Addis Ababa,Ethiopia,8.54,5/12/2022
+CX2366,Cathay Pacific,Hong Kong International,Hong Kong,China,1:31 PM,Copenhagen Airport,Copenhagen,Denmark,17.66,3/13/2022
+ET4601,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,11:29 AM,Hamad International,Doha,Qatar,21.68,4/24/2022
+QF2881,Qantas,Sydney Airport,Sydney,Australia,7:10 PM,Melbourne Airport,Melbourne,Australia,5.74,6/28/2022
+EK7982,Emirates,Dubai International,Dubai,UAE,12:12 AM,Hamad International,Doha,Qatar,9.48,1/8/2022
+AM2907,Aeroméxico,Benito Juárez International,Mexico City,Mexico,7:56 AM,O'Hare International,Chicago,USA,12.51,11/16/2022
+EK1892,Emirates,Dubai International,Dubai,UAE,3:41 PM,Leonardo da Vinci International,Rome,Italy,5.16,6/3/2022
+DL8529,Delta Air Lines,John F. Kennedy International,New York,USA,9:06 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,11.35,4/5/2022
+ET7092,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,12:46 AM,Hamad International,Doha,Qatar,5.37,9/27/2022
+ET4685,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,11:04 PM,Hamad International,Doha,Qatar,18.54,8/13/2022
+AF6288,Air France,Charles de Gaulle,Paris,France,5:27 AM,Cape Town International,Cape Town,South Africa,23.01,11/6/2022
+NZ9663,Air New Zealand,Auckland Airport,Auckland,New Zealand,11:27 AM,Sydney Airport,Sydney,Australia,11.74,10/29/2022
+TG6378,Thai Airways,Suvarnabhumi,Bangkok,Thailand,10:28 AM,Haneda,Tokyo,Japan,9.38,2/11/2022
+AC2475,Air Canada,Toronto Pearson,Toronto,Canada,8:24 PM,John F. Kennedy International,New York,USA,8.02,3/23/2022
+IB6162,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5:56 AM,Charles de Gaulle,Paris,France,23.17,7/5/2022
+KE7452,Korean Air,Incheon International,Seoul,South Korea,9:00 PM,Benito Juárez International,Mexico City,Mexico,22.55,3/27/2022
+KL2299,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,4:06 PM,Charles de Gaulle,Paris,France,22.16,10/28/2022
+DL5196,Delta Air Lines,John F. Kennedy International,New York,USA,6:34 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,9.46,8/10/2022
+AF7165,Air France,Charles de Gaulle,Paris,France,5:34 AM,Frankfurt Airport,Frankfurt,Germany,15.24,7/4/2022
+BA5126,British Airways,Heathrow,London,UK,7:33 PM,Charles de Gaulle,Paris,France,11.82,2/19/2022
+NZ2281,Air New Zealand,Auckland Airport,Auckland,New Zealand,10:49 AM,Brisbane Airport,Brisbane,Australia,6.74,6/19/2022
+AZ6282,Alitalia,Leonardo da Vinci International,Rome,Italy,1:40 AM,Charles de Gaulle,Paris,France,7.38,10/30/2022
+LH1740,Lufthansa,Frankfurt Airport,Frankfurt,Germany,3:56 AM,Charles de Gaulle,Paris,France,19.97,2/22/2022
+WN7692,Southwest Airlines,Los Angeles International,Los Angeles,USA,8:42 PM,San Francisco International,San Francisco,USA,20.17,11/2/2022
+SQ4120,Singapore Airlines,Changi,Singapore,Singapore,11:33 PM,Beijing Capital International,Beijing,China,11.29,7/31/2022
+DL4188,Delta Air Lines,John F. Kennedy International,New York,USA,7:52 AM,Stockholm Arlanda,Stockholm,Sweden,15.68,3/26/2022
+QF1128,Qantas,Sydney Airport,Sydney,Australia,10:30 PM,Melbourne Airport,Melbourne,Australia,16.5,4/27/2022
+EK2263,Emirates,Dubai International,Dubai,UAE,11:32 AM,Hamad International,Doha,Qatar,15.38,5/31/2022
+AV5220,Avianca,El Dorado International,Bogotá,Colombia,10:39 AM,O'Hare International,Chicago,USA,11.31,8/9/2022
+SA5422,South African Airways,O.R. Tambo International,Johannesburg,South Africa,10:26 PM,Bole International,Addis Ababa,Ethiopia,4.87,11/15/2022
+NH7997,All Nippon Airways,Haneda,Tokyo,Japan,6:44 PM,São Paulo/Guarulhos International,São Paulo,Brazil,1.79,12/8/2022
+SA3713,South African Airways,O.R. Tambo International,Johannesburg,South Africa,1:01 PM,Frankfurt Airport,Frankfurt,Germany,23.43,4/2/2022
+AI1996,Air India,Indira Gandhi International,Delhi,India,7:03 PM,Chhatrapati Shivaji International,Mumbai,India,7.79,1/16/2022
+BA4592,British Airways,Heathrow,London,UK,4:27 PM,Stockholm Arlanda,Stockholm,Sweden,4.89,8/17/2022
+KE5316,Korean Air,Incheon International,Seoul,South Korea,11:41 AM,Haneda,Tokyo,Japan,21.28,4/6/2022
+WN5339,Southwest Airlines,Los Angeles International,Los Angeles,USA,12:26 AM,San Francisco International,San Francisco,USA,1.03,4/21/2022
+AI3110,Air India,Indira Gandhi International,Delhi,India,5:37 PM,Chhatrapati Shivaji International,Mumbai,India,16.72,3/29/2022
+ET5592,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,2:59 PM,Hamad International,Doha,Qatar,8.3,5/21/2022
+AA5224,American Airlines,John F. Kennedy International,New York,USA,2:48 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,21.64,11/26/2022
+AI5732,Air India,Indira Gandhi International,Delhi,India,1:17 PM,Chhatrapati Shivaji International,Mumbai,India,7.4,8/4/2022
+AV9933,Avianca,El Dorado International,Bogotá,Colombia,8:10 PM,O'Hare International,Chicago,USA,8.58,2/1/2022
+UA5419,United Airlines,Los Angeles International,Los Angeles,USA,2:48 PM,Copenhagen Airport,Copenhagen,Denmark,1.62,2/3/2022
+KE3382,Korean Air,Incheon International,Seoul,South Korea,9:20 AM,El Dorado International,Bogotá,Colombia,21.06,9/1/2022
+CX7264,Cathay Pacific,Hong Kong International,Hong Kong,China,8:08 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,19.63,10/15/2022
+TG5589,Thai Airways,Suvarnabhumi,Bangkok,Thailand,7:22 AM,Changi,Singapore,Singapore,23.29,6/4/2022
+UA6087,United Airlines,Los Angeles International,Los Angeles,USA,2:50 AM,San Francisco International,San Francisco,USA,1.47,2/18/2022
+SA3736,South African Airways,O.R. Tambo International,Johannesburg,South Africa,8:12 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,4.57,4/23/2022
+LH4196,Lufthansa,Frankfurt Airport,Frankfurt,Germany,8:41 AM,Ministro Pistarini International,Buenos Aires,Argentina,17.36,8/19/2022
+IB4796,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,8:14 PM,Charles de Gaulle,Paris,France,22.98,8/18/2022
+AV3448,Avianca,El Dorado International,Bogotá,Colombia,8:16 PM,John F. Kennedy International,New York,USA,4.75,12/28/2022
+SA4087,South African Airways,O.R. Tambo International,Johannesburg,South Africa,8:37 PM,Charles de Gaulle,Paris,France,18.4,8/11/2022
+AZ7615,Alitalia,Leonardo da Vinci International,Rome,Italy,11:28 PM,Charles de Gaulle,Paris,France,3.8,5/16/2022
+AI8841,Air India,Indira Gandhi International,Delhi,India,5:38 AM,Chhatrapati Shivaji International,Mumbai,India,8.53,8/1/2022
+SK9722,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,6:44 PM,Charles de Gaulle,Paris,France,3.96,2/24/2022
+AM5776,Aeroméxico,Benito Juárez International,Mexico City,Mexico,1:36 AM,O'Hare International,Chicago,USA,10.78,3/5/2022
+IB2973,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5:10 AM,Charles de Gaulle,Paris,France,3.51,12/9/2022
+KE2908,Korean Air,Incheon International,Seoul,South Korea,4:33 AM,Haneda,Tokyo,Japan,22.52,10/2/2022
+ET8279,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,11:21 PM,Leonardo da Vinci International,Rome,Italy,15.43,9/5/2022
+BA1635,British Airways,Heathrow,London,UK,5:47 AM,Leonardo da Vinci International,Rome,Italy,1.93,9/2/2022
+LH1345,Lufthansa,Frankfurt Airport,Frankfurt,Germany,2:06 PM,Leonardo da Vinci International,Rome,Italy,2.85,7/28/2022
+DL4655,Delta Air Lines,John F. Kennedy International,New York,USA,12:19 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,13.05,3/13/2022
+LA2996,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,10:16 PM,Ministro Pistarini International,Buenos Aires,Argentina,6.31,1/19/2022
+AZ8989,Alitalia,Leonardo da Vinci International,Rome,Italy,8:08 PM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,1.83,3/22/2022
+AM5655,Aeroméxico,Benito Juárez International,Mexico City,Mexico,5:46 AM,O'Hare International,Chicago,USA,4.26,4/9/2022
+NZ1208,Air New Zealand,Auckland Airport,Auckland,New Zealand,6:33 AM,Beijing Capital International,Beijing,China,6.29,7/16/2022
+ET3908,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,4:04 AM,Hamad International,Doha,Qatar,9.99,8/29/2022
+LA3180,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,5:45 PM,Kuala Lumpur International,Kuala Lumpur,Malaysia,9.53,12/5/2022
+AM4031,Aeroméxico,Benito Juárez International,Mexico City,Mexico,2:00 AM,O'Hare International,Chicago,USA,7.41,12/8/2022
+AI2188,Air India,Indira Gandhi International,Delhi,India,3:43 AM,Chhatrapati Shivaji International,Mumbai,India,23.34,11/6/2022
+AA8316,American Airlines,John F. Kennedy International,New York,USA,10:43 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,6.81,9/9/2022
+AA8058,American Airlines,John F. Kennedy International,New York,USA,1:18 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,12.74,8/5/2022
+SQ7261,Singapore Airlines,Changi,Singapore,Singapore,12:43 PM,Beijing Capital International,Beijing,China,18.37,1/25/2022
+NZ9667,Air New Zealand,Auckland Airport,Auckland,New Zealand,6:42 PM,Hong Kong International,Hong Kong,China,22.93,6/22/2022
+QF1378,Qantas,Sydney Airport,Sydney,Australia,3:06 AM,Incheon International,Seoul,South Korea,6.6,9/24/2022
+NZ6527,Air New Zealand,Auckland Airport,Auckland,New Zealand,9:38 PM,Suvarnabhumi,Bangkok,Thailand,16.66,4/1/2022
+AZ1133,Alitalia,Leonardo da Vinci International,Rome,Italy,2:58 AM,Charles de Gaulle,Paris,France,12.44,5/18/2022
+CX7337,Cathay Pacific,Hong Kong International,Hong Kong,China,6:13 PM,Changi,Singapore,Singapore,2.68,10/22/2022
+AZ2051,Alitalia,Leonardo da Vinci International,Rome,Italy,11:17 PM,Charles de Gaulle,Paris,France,1.6,8/8/2022
+IB1305,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,1:02 PM,Charles de Gaulle,Paris,France,7.53,9/26/2022
+IB3960,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,10:50 PM,Charles de Gaulle,Paris,France,19.49,8/31/2022
+KE3490,Korean Air,Incheon International,Seoul,South Korea,11:58 PM,Haneda,Tokyo,Japan,22.07,5/4/2022
+KE1770,Korean Air,Incheon International,Seoul,South Korea,12:39 PM,Jomo Kenyatta International,Nairobi,Kenya,12.95,10/9/2022
+DL4343,Delta Air Lines,John F. Kennedy International,New York,USA,11:35 PM,Logan International,Boston,USA,3.23,12/21/2022
+AI7902,Air India,Indira Gandhi International,Delhi,India,8:28 PM,Chhatrapati Shivaji International,Mumbai,India,6.88,3/22/2022
+BA3914,British Airways,Heathrow,London,UK,9:43 PM,Charles de Gaulle,Paris,France,10.82,9/15/2022
+AZ2999,Alitalia,Leonardo da Vinci International,Rome,Italy,3:30 AM,Charles de Gaulle,Paris,France,3.22,12/7/2022
+NZ8224,Air New Zealand,Auckland Airport,Auckland,New Zealand,4:45 AM,Sydney Airport,Sydney,Australia,5.29,2/4/2022
+AM3761,Aeroméxico,Benito Juárez International,Mexico City,Mexico,4:10 AM,Ministro Pistarini International,Buenos Aires,Argentina,11.0,2/17/2022
+LA9044,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,8:25 AM,Benito Juárez International,Mexico City,Mexico,9.08,11/28/2022
+KL4907,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,1:51 AM,Frankfurt Airport,Frankfurt,Germany,15.56,11/29/2022
+BA6203,British Airways,Heathrow,London,UK,12:29 AM,Charles de Gaulle,Paris,France,17.54,6/11/2022
+TG3685,Thai Airways,Suvarnabhumi,Bangkok,Thailand,2:55 AM,Changi,Singapore,Singapore,5.9,2/4/2022
+AM6473,Aeroméxico,Benito Juárez International,Mexico City,Mexico,7:29 AM,O'Hare International,Chicago,USA,8.48,12/28/2022
+DL1925,Delta Air Lines,John F. Kennedy International,New York,USA,10:57 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,12.03,7/7/2022
+KE9981,Korean Air,Incheon International,Seoul,South Korea,3:49 AM,Haneda,Tokyo,Japan,1.22,8/21/2022
+CX2774,Cathay Pacific,Hong Kong International,Hong Kong,China,10:57 PM,Changi,Singapore,Singapore,14.63,3/16/2022
+LH7638,Lufthansa,Frankfurt Airport,Frankfurt,Germany,6:43 PM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5.87,8/19/2022
+LA1124,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,6:40 PM,Ministro Pistarini International,Buenos Aires,Argentina,8.52,6/1/2022
+IB6663,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,2:05 AM,Hamad International,Doha,Qatar,14.22,4/26/2022
+AM2401,Aeroméxico,Benito Juárez International,Mexico City,Mexico,2:50 PM,Frankfurt Airport,Frankfurt,Germany,20.94,5/20/2022
+EK4042,Emirates,Dubai International,Dubai,UAE,5:45 AM,Hamad International,Doha,Qatar,3.39,8/15/2022
+AI2783,Air India,Indira Gandhi International,Delhi,India,8:34 PM,Chhatrapati Shivaji International,Mumbai,India,22.31,4/19/2022
+CX6018,Cathay Pacific,Hong Kong International,Hong Kong,China,5:54 PM,Changi,Singapore,Singapore,16.06,8/24/2022
+KE9018,Korean Air,Incheon International,Seoul,South Korea,11:56 AM,Haneda,Tokyo,Japan,7.37,1/5/2022
+AM6142,Aeroméxico,Benito Juárez International,Mexico City,Mexico,1:07 AM,O'Hare International,Chicago,USA,10.84,10/1/2022
+SK2247,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,12:51 AM,San Francisco International,San Francisco,USA,21.09,4/25/2022
+AI3081,Air India,Indira Gandhi International,Delhi,India,2:36 PM,Hong Kong International,Hong Kong,China,5.92,5/31/2022
+BA2034,British Airways,Heathrow,London,UK,11:49 AM,Copenhagen Airport,Copenhagen,Denmark,5.6,10/12/2022
+CX8055,Cathay Pacific,Hong Kong International,Hong Kong,China,7:18 AM,Changi,Singapore,Singapore,16.07,3/20/2022
+NH5949,All Nippon Airways,Haneda,Tokyo,Japan,6:44 PM,Frankfurt Airport,Frankfurt,Germany,3.01,12/30/2022
+SK4122,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,4:46 AM,Charles de Gaulle,Paris,France,18.85,4/20/2022
+BA4267,British Airways,Heathrow,London,UK,6:19 AM,Charles de Gaulle,Paris,France,6.03,7/22/2022
+AZ1147,Alitalia,Leonardo da Vinci International,Rome,Italy,2:48 AM,Charles de Gaulle,Paris,France,13.11,9/22/2022
+BA6099,British Airways,Heathrow,London,UK,5:00 PM,Hamad International,Doha,Qatar,17.91,7/24/2022
+NH7502,All Nippon Airways,Haneda,Tokyo,Japan,3:22 AM,Incheon International,Seoul,South Korea,6.59,7/17/2022
+QR5358,Qatar Airways,Hamad International,Doha,Qatar,6:31 AM,Jomo Kenyatta International,Nairobi,Kenya,22.13,8/30/2022
+NZ9485,Air New Zealand,Auckland Airport,Auckland,New Zealand,2:05 AM,Sydney Airport,Sydney,Australia,19.87,9/3/2022
+ET3891,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,8:39 PM,Miami International,Miami,USA,20.5,4/5/2022
+AI4546,Air India,Indira Gandhi International,Delhi,India,6:32 AM,Chhatrapati Shivaji International,Mumbai,India,15.01,7/13/2022
+AV8641,Avianca,El Dorado International,Bogotá,Colombia,5:19 PM,O'Hare International,Chicago,USA,19.33,6/9/2022
+AA6725,American Airlines,John F. Kennedy International,New York,USA,4:09 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,5.53,5/14/2022
+AA7566,American Airlines,John F. Kennedy International,New York,USA,9:26 PM,Charles de Gaulle,Paris,France,11.67,5/25/2022
+SK1280,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,10:03 AM,Charles de Gaulle,Paris,France,2.96,3/24/2022
+AF3201,Air France,Charles de Gaulle,Paris,France,6:38 PM,Frankfurt Airport,Frankfurt,Germany,7.41,12/23/2022
+AF2406,Air France,Charles de Gaulle,Paris,France,9:38 PM,Zurich Airport,Zurich,Switzerland,5.98,5/30/2022
+SQ4687,Singapore Airlines,Changi,Singapore,Singapore,12:18 PM,Beijing Capital International,Beijing,China,7.19,2/10/2022
+EK5658,Emirates,Dubai International,Dubai,UAE,11:36 AM,Hamad International,Doha,Qatar,21.71,10/18/2022
+ET4570,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,7:44 AM,Hamad International,Doha,Qatar,23.63,12/16/2022
+IB2768,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5:29 AM,Charles de Gaulle,Paris,France,21.82,6/22/2022
+AC1711,Air Canada,Toronto Pearson,Toronto,Canada,6:46 PM,Arturo Merino Benítez International,Santiago,Chile,22.11,9/13/2022
+TG2641,Thai Airways,Suvarnabhumi,Bangkok,Thailand,3:55 PM,Changi,Singapore,Singapore,7.59,9/20/2022
+TG3277,Thai Airways,Suvarnabhumi,Bangkok,Thailand,10:19 AM,Changi,Singapore,Singapore,9.51,3/14/2022
+IB3208,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,12:27 PM,Charles de Gaulle,Paris,France,18.88,2/23/2022
+AV5220,Avianca,El Dorado International,Bogotá,Colombia,3:01 PM,O'Hare International,Chicago,USA,7.64,2/8/2022
+AF4902,Air France,Charles de Gaulle,Paris,France,1:58 AM,Frankfurt Airport,Frankfurt,Germany,13.69,6/19/2022
+IB6339,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,12:48 PM,Auckland Airport,Auckland,New Zealand,13.26,7/4/2022
+ET5120,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,12:40 AM,Hamad International,Doha,Qatar,24.0,11/27/2022
+AF5963,Air France,Charles de Gaulle,Paris,France,4:33 PM,Munich Airport,Munich,Germany,12.79,1/16/2022
+LH8334,Lufthansa,Frankfurt Airport,Frankfurt,Germany,6:06 AM,Charles de Gaulle,Paris,France,6.1,11/29/2022
+LH4171,Lufthansa,Frankfurt Airport,Frankfurt,Germany,10:19 PM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,11.03,8/24/2022
+AZ3352,Alitalia,Leonardo da Vinci International,Rome,Italy,11:02 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,13.42,9/16/2022
+EK9711,Emirates,Dubai International,Dubai,UAE,1:37 PM,Hamad International,Doha,Qatar,19.74,7/28/2022
+ET8782,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,12:27 AM,Hamad International,Doha,Qatar,22.91,1/5/2022
+SK7279,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,12:30 PM,Zurich Airport,Zurich,Switzerland,4.21,9/25/2022
+BA2815,British Airways,Heathrow,London,UK,6:39 AM,Munich Airport,Munich,Germany,17.82,10/22/2022
+SK7036,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,1:37 AM,Zurich Airport,Zurich,Switzerland,14.22,1/27/2022
+DL5104,Delta Air Lines,John F. Kennedy International,New York,USA,1:57 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,8.19,1/19/2022
+SK1678,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,8:46 AM,Charles de Gaulle,Paris,France,20.85,1/20/2022
+SA4845,South African Airways,O.R. Tambo International,Johannesburg,South Africa,8:40 AM,Charles de Gaulle,Paris,France,6.58,9/19/2022
+DL1278,Delta Air Lines,John F. Kennedy International,New York,USA,6:34 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,9.75,8/28/2022
+TG8145,Thai Airways,Suvarnabhumi,Bangkok,Thailand,2:02 AM,Changi,Singapore,Singapore,1.16,2/3/2022
+AF8924,Air France,Charles de Gaulle,Paris,France,12:24 PM,Dallas/Fort Worth International,Dallas,USA,1.59,6/15/2022
+KE8445,Korean Air,Incheon International,Seoul,South Korea,9:13 AM,Miami International,Miami,USA,18.97,6/12/2022
+SA4851,South African Airways,O.R. Tambo International,Johannesburg,South Africa,5:46 AM,Charles de Gaulle,Paris,France,13.18,11/28/2022
+AV5119,Avianca,El Dorado International,Bogotá,Colombia,5:15 PM,Dallas/Fort Worth International,Dallas,USA,18.73,6/9/2022
+AF3372,Air France,Charles de Gaulle,Paris,France,7:40 PM,Frankfurt Airport,Frankfurt,Germany,15.48,1/7/2022
+IB7760,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,12:53 AM,Charles de Gaulle,Paris,France,9.01,5/19/2022
+TG3173,Thai Airways,Suvarnabhumi,Bangkok,Thailand,2:39 PM,Beijing Capital International,Beijing,China,2.8,8/20/2022
+QR7627,Qatar Airways,Hamad International,Doha,Qatar,8:51 PM,Bole International,Addis Ababa,Ethiopia,1.15,11/5/2022
+AM1832,Aeroméxico,Benito Juárez International,Mexico City,Mexico,5:08 PM,O'Hare International,Chicago,USA,2.16,9/19/2022
+DL3294,Delta Air Lines,John F. Kennedy International,New York,USA,4:48 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,18.31,7/20/2022
+SA5199,South African Airways,O.R. Tambo International,Johannesburg,South Africa,9:18 AM,Charles de Gaulle,Paris,France,20.71,6/22/2022
+CX8522,Cathay Pacific,Hong Kong International,Hong Kong,China,1:24 AM,Charles de Gaulle,Paris,France,19.17,9/13/2022
+BA7579,British Airways,Heathrow,London,UK,11:05 AM,Charles de Gaulle,Paris,France,18.03,7/15/2022
+KL6135,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,4:33 PM,Charles de Gaulle,Paris,France,5.24,1/17/2022
+QF7414,Qantas,Sydney Airport,Sydney,Australia,12:13 PM,Beijing Capital International,Beijing,China,15.22,1/5/2022
+AM1964,Aeroméxico,Benito Juárez International,Mexico City,Mexico,1:00 AM,O'Hare International,Chicago,USA,10.5,4/23/2022
+QR3251,Qatar Airways,Hamad International,Doha,Qatar,6:58 AM,Bole International,Addis Ababa,Ethiopia,13.69,8/10/2022
+QR6552,Qatar Airways,Hamad International,Doha,Qatar,8:33 PM,Heathrow,London,UK,20.09,1/15/2022
+NZ7779,Air New Zealand,Auckland Airport,Auckland,New Zealand,4:09 AM,Sydney Airport,Sydney,Australia,22.7,3/20/2022
+AC1756,Air Canada,Toronto Pearson,Toronto,Canada,2:28 PM,John F. Kennedy International,New York,USA,11.26,9/18/2022
+CX3807,Cathay Pacific,Hong Kong International,Hong Kong,China,3:21 PM,Haneda,Tokyo,Japan,22.18,9/26/2022
+QF4267,Qantas,Sydney Airport,Sydney,Australia,2:22 PM,Suvarnabhumi,Bangkok,Thailand,8.03,12/8/2022
+QF9884,Qantas,Sydney Airport,Sydney,Australia,3:22 PM,Melbourne Airport,Melbourne,Australia,14.82,12/17/2022
+SK6983,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,5:38 AM,São Paulo/Guarulhos International,São Paulo,Brazil,12.86,9/5/2022
+SK1423,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,1:14 AM,Charles de Gaulle,Paris,France,19.85,12/27/2022
+KL9656,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5:25 PM,Charles de Gaulle,Paris,France,23.2,1/30/2022
+NZ1648,Air New Zealand,Auckland Airport,Auckland,New Zealand,3:55 PM,Sydney Airport,Sydney,Australia,13.14,7/19/2022
+AZ5181,Alitalia,Leonardo da Vinci International,Rome,Italy,1:11 PM,Charles de Gaulle,Paris,France,18.88,2/28/2022
+KE8449,Korean Air,Incheon International,Seoul,South Korea,6:00 PM,Suvarnabhumi,Bangkok,Thailand,10.66,5/8/2022
+KL4801,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,7:20 PM,Charles de Gaulle,Paris,France,17.41,7/30/2022
+KE1775,Korean Air,Incheon International,Seoul,South Korea,7:25 AM,Beijing Capital International,Beijing,China,7.29,5/14/2022
+QR5279,Qatar Airways,Hamad International,Doha,Qatar,10:01 PM,Bole International,Addis Ababa,Ethiopia,22.74,2/18/2022
+SQ2653,Singapore Airlines,Changi,Singapore,Singapore,5:26 PM,Beijing Capital International,Beijing,China,20.4,6/20/2022
+IB3835,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,11:51 AM,Charles de Gaulle,Paris,France,21.27,1/8/2022
+LA7781,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,3:50 AM,Ministro Pistarini International,Buenos Aires,Argentina,4.04,3/17/2022
+NZ9485,Air New Zealand,Auckland Airport,Auckland,New Zealand,4:43 PM,Sydney Airport,Sydney,Australia,16.72,1/1/2022
+QR1607,Qatar Airways,Hamad International,Doha,Qatar,8:56 PM,Bole International,Addis Ababa,Ethiopia,9.8,8/22/2022
+KE9560,Korean Air,Incheon International,Seoul,South Korea,10:05 AM,Haneda,Tokyo,Japan,20.63,2/21/2022
+WN3384,Southwest Airlines,Los Angeles International,Los Angeles,USA,11:39 PM,Seattle-Tacoma International,Seattle,USA,16.25,11/21/2022
+SK3399,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,12:25 PM,Charles de Gaulle,Paris,France,7.42,3/25/2022
+KL9278,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,3:04 PM,Charles de Gaulle,Paris,France,10.33,2/15/2022
+AC3780,Air Canada,Toronto Pearson,Toronto,Canada,9:32 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,8.06,5/15/2022
+SA6283,South African Airways,O.R. Tambo International,Johannesburg,South Africa,5:06 PM,Charles de Gaulle,Paris,France,14.14,9/6/2022
+IB7229,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,2:05 PM,Frankfurt Airport,Frankfurt,Germany,9.91,7/17/2022
+SA5534,South African Airways,O.R. Tambo International,Johannesburg,South Africa,8:36 PM,Charles de Gaulle,Paris,France,2.89,10/24/2022
+IB3835,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,8:38 PM,Charles de Gaulle,Paris,France,21.13,10/1/2022
+UA9032,United Airlines,Los Angeles International,Los Angeles,USA,4:29 AM,San Francisco International,San Francisco,USA,23.41,5/29/2022
+BA9628,British Airways,Heathrow,London,UK,8:28 PM,Charles de Gaulle,Paris,France,20.83,7/1/2022
+KL6805,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,9:47 PM,Dallas/Fort Worth International,Dallas,USA,9.17,8/16/2022
+AM4317,Aeroméxico,Benito Juárez International,Mexico City,Mexico,6:32 PM,O'Hare International,Chicago,USA,18.31,8/24/2022
+AZ3825,Alitalia,Leonardo da Vinci International,Rome,Italy,7:32 AM,Charles de Gaulle,Paris,France,3.15,11/30/2022
+SQ7058,Singapore Airlines,Changi,Singapore,Singapore,5:23 PM,Beijing Capital International,Beijing,China,2.68,5/20/2022
+QR3183,Qatar Airways,Hamad International,Doha,Qatar,11:08 AM,Bole International,Addis Ababa,Ethiopia,20.26,1/5/2022
+NH9393,All Nippon Airways,Haneda,Tokyo,Japan,8:21 PM,Incheon International,Seoul,South Korea,6.63,10/17/2022
+EK5171,Emirates,Dubai International,Dubai,UAE,9:40 PM,Hamad International,Doha,Qatar,10.75,9/3/2022
+IB4707,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,1:22 AM,Charles de Gaulle,Paris,France,11.96,9/23/2022
+AZ3017,Alitalia,Leonardo da Vinci International,Rome,Italy,3:56 PM,Charles de Gaulle,Paris,France,14.5,1/11/2022
+BA8910,British Airways,Heathrow,London,UK,11:50 AM,John F. Kennedy International,New York,USA,14.55,12/25/2022
+SA7702,South African Airways,O.R. Tambo International,Johannesburg,South Africa,2:02 PM,Charles de Gaulle,Paris,France,13.18,2/24/2022
+LH7664,Lufthansa,Frankfurt Airport,Frankfurt,Germany,6:46 PM,Charles de Gaulle,Paris,France,15.78,2/4/2022
+NZ1689,Air New Zealand,Auckland Airport,Auckland,New Zealand,12:34 PM,Denver International,Denver,USA,12.72,11/30/2022
+AA7542,American Airlines,John F. Kennedy International,New York,USA,10:43 AM,Toronto Pearson,Toronto,Canada,16.9,9/7/2022
+IB5378,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,1:02 PM,Charles de Gaulle,Paris,France,19.76,7/6/2022
+QR1780,Qatar Airways,Hamad International,Doha,Qatar,12:10 AM,Bole International,Addis Ababa,Ethiopia,5.15,10/1/2022
+NH8979,All Nippon Airways,Haneda,Tokyo,Japan,1:35 PM,Sydney Airport,Sydney,Australia,21.94,5/30/2022
+NZ3240,Air New Zealand,Auckland Airport,Auckland,New Zealand,6:17 PM,Sydney Airport,Sydney,Australia,19.85,4/19/2022
+AV9472,Avianca,El Dorado International,Bogotá,Colombia,3:33 AM,Benito Juárez International,Mexico City,Mexico,20.15,12/27/2022
+SA2417,South African Airways,O.R. Tambo International,Johannesburg,South Africa,11:21 PM,Charles de Gaulle,Paris,France,7.97,3/15/2022
+AM6577,Aeroméxico,Benito Juárez International,Mexico City,Mexico,9:47 AM,O'Hare International,Chicago,USA,14.78,10/28/2022
+UA3188,United Airlines,Los Angeles International,Los Angeles,USA,9:02 AM,San Francisco International,San Francisco,USA,9.03,5/30/2022
+AA3153,American Airlines,John F. Kennedy International,New York,USA,11:40 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,23.73,11/6/2022
+AV3547,Avianca,El Dorado International,Bogotá,Colombia,9:24 PM,Copenhagen Airport,Copenhagen,Denmark,5.42,4/26/2022
+SK9472,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,8:10 AM,Charles de Gaulle,Paris,France,4.12,3/28/2022
+SA8115,South African Airways,O.R. Tambo International,Johannesburg,South Africa,4:39 AM,Charles de Gaulle,Paris,France,1.75,3/22/2022
+DL1925,Delta Air Lines,John F. Kennedy International,New York,USA,3:31 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,17.04,8/24/2022
+DL5196,Delta Air Lines,John F. Kennedy International,New York,USA,8:23 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,10.82,8/8/2022
+QF8551,Qantas,Sydney Airport,Sydney,Australia,3:45 AM,Melbourne Airport,Melbourne,Australia,13.22,8/6/2022
+SA4001,South African Airways,O.R. Tambo International,Johannesburg,South Africa,1:11 PM,John F. Kennedy International,New York,USA,14.11,10/29/2022
+NZ5671,Air New Zealand,Auckland Airport,Auckland,New Zealand,7:05 AM,Brisbane Airport,Brisbane,Australia,21.65,10/31/2022
+AI9592,Air India,Indira Gandhi International,Delhi,India,6:43 AM,Chhatrapati Shivaji International,Mumbai,India,22.33,1/27/2022
+AV9376,Avianca,El Dorado International,Bogotá,Colombia,6:25 PM,O'Hare International,Chicago,USA,13.22,11/4/2022
+CX8117,Cathay Pacific,Hong Kong International,Hong Kong,China,2:49 AM,Ministro Pistarini International,Buenos Aires,Argentina,9.63,1/30/2022
+KE3996,Korean Air,Incheon International,Seoul,South Korea,11:52 PM,Haneda,Tokyo,Japan,17.15,10/21/2022
+KL7828,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,4:34 PM,Stockholm Arlanda,Stockholm,Sweden,13.82,2/17/2022
+IB8118,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,11:05 PM,Charles de Gaulle,Paris,France,2.84,8/21/2022
+SK3409,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,9:02 PM,Vienna International,Vienna,Austria,6.03,11/1/2022
+IB1986,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,7:14 AM,Benito Juárez International,Mexico City,Mexico,18.36,10/31/2022
+LH5941,Lufthansa,Frankfurt Airport,Frankfurt,Germany,2:23 AM,Charles de Gaulle,Paris,France,5.62,12/6/2022
+AA7149,American Airlines,John F. Kennedy International,New York,USA,11:00 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,2.08,6/5/2022
+NZ2873,Air New Zealand,Auckland Airport,Auckland,New Zealand,3:40 AM,Melbourne Airport,Melbourne,Australia,7.59,2/11/2022
+KE8696,Korean Air,Incheon International,Seoul,South Korea,8:09 AM,Haneda,Tokyo,Japan,10.14,10/22/2022
+AI6757,Air India,Indira Gandhi International,Delhi,India,9:36 AM,Incheon International,Seoul,South Korea,4.51,1/13/2022
+NZ9915,Air New Zealand,Auckland Airport,Auckland,New Zealand,1:33 PM,Sydney Airport,Sydney,Australia,22.57,9/1/2022
+SA9580,South African Airways,O.R. Tambo International,Johannesburg,South Africa,12:49 PM,Charles de Gaulle,Paris,France,11.05,2/11/2022
+BA1044,British Airways,Heathrow,London,UK,8:07 PM,Charles de Gaulle,Paris,France,14.81,12/12/2022
+EK7539,Emirates,Dubai International,Dubai,UAE,8:35 AM,Hamad International,Doha,Qatar,3.01,5/9/2022
+CX6106,Cathay Pacific,Hong Kong International,Hong Kong,China,12:27 AM,Changi,Singapore,Singapore,6.7,11/5/2022
+BA3458,British Airways,Heathrow,London,UK,1:42 AM,Charles de Gaulle,Paris,France,21.18,10/8/2022
+AV7494,Avianca,El Dorado International,Bogotá,Colombia,3:58 AM,Vancouver International,Vancouver,Canada,4.09,10/29/2022
+SA1644,South African Airways,O.R. Tambo International,Johannesburg,South Africa,9:34 AM,Bole International,Addis Ababa,Ethiopia,14.81,12/3/2022
+SQ9811,Singapore Airlines,Changi,Singapore,Singapore,10:30 PM,Kuala Lumpur International,Kuala Lumpur,Malaysia,17.2,2/2/2022
+AI9592,Air India,Indira Gandhi International,Delhi,India,4:47 AM,Chhatrapati Shivaji International,Mumbai,India,9.63,7/19/2022
+CX5757,Cathay Pacific,Hong Kong International,Hong Kong,China,7:33 PM,Changi,Singapore,Singapore,23.5,12/15/2022
+KL3724,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,1:20 PM,Charles de Gaulle,Paris,France,11.82,5/16/2022
+QR7262,Qatar Airways,Hamad International,Doha,Qatar,9:18 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,13.62,11/12/2022
+CX9953,Cathay Pacific,Hong Kong International,Hong Kong,China,11:17 AM,Sydney Airport,Sydney,Australia,5.05,12/27/2022
+TG7268,Thai Airways,Suvarnabhumi,Bangkok,Thailand,3:11 PM,Sydney Airport,Sydney,Australia,20.25,6/21/2022
+AZ7072,Alitalia,Leonardo da Vinci International,Rome,Italy,1:56 PM,Charles de Gaulle,Paris,France,10.48,11/7/2022
+WN7777,Southwest Airlines,Los Angeles International,Los Angeles,USA,10:19 PM,San Francisco International,San Francisco,USA,13.61,9/16/2022
+AI3088,Air India,Indira Gandhi International,Delhi,India,5:27 AM,Chhatrapati Shivaji International,Mumbai,India,14.6,1/31/2022
+EK9217,Emirates,Dubai International,Dubai,UAE,10:26 AM,Hamad International,Doha,Qatar,19.31,8/2/2022
+WN9690,Southwest Airlines,Los Angeles International,Los Angeles,USA,11:55 PM,San Francisco International,San Francisco,USA,13.66,9/29/2022
+UA5070,United Airlines,Los Angeles International,Los Angeles,USA,1:04 AM,Munich Airport,Munich,Germany,21.23,3/28/2022
+BA8910,British Airways,Heathrow,London,UK,11:46 PM,John F. Kennedy International,New York,USA,6.68,4/20/2022
+SA2908,South African Airways,O.R. Tambo International,Johannesburg,South Africa,9:04 PM,Charles de Gaulle,Paris,France,23.58,2/15/2022
+AV4476,Avianca,El Dorado International,Bogotá,Colombia,4:01 AM,O'Hare International,Chicago,USA,20.29,12/22/2022
+SK4327,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,10:37 PM,Charles de Gaulle,Paris,France,15.74,3/10/2022
+QR7515,Qatar Airways,Hamad International,Doha,Qatar,3:23 PM,Bole International,Addis Ababa,Ethiopia,17.44,1/20/2022
+AI8209,Air India,Indira Gandhi International,Delhi,India,7:58 PM,Chhatrapati Shivaji International,Mumbai,India,22.72,11/21/2022
+AV4168,Avianca,El Dorado International,Bogotá,Colombia,11:07 AM,O'Hare International,Chicago,USA,17.36,5/1/2022
+QF3832,Qantas,Sydney Airport,Sydney,Australia,7:39 AM,Changi,Singapore,Singapore,4.64,8/15/2022
+ET7222,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,6:37 PM,Hamad International,Doha,Qatar,14.5,8/26/2022
+KL9874,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5:00 AM,Hamad International,Doha,Qatar,23.2,1/2/2022
+LH6305,Lufthansa,Frankfurt Airport,Frankfurt,Germany,5:06 PM,Charles de Gaulle,Paris,France,23.46,12/15/2022
+AV4290,Avianca,El Dorado International,Bogotá,Colombia,4:57 AM,O'Hare International,Chicago,USA,5.35,4/25/2022
+LA4298,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,2:59 AM,Ministro Pistarini International,Buenos Aires,Argentina,5.94,8/6/2022
+QR1102,Qatar Airways,Hamad International,Doha,Qatar,4:19 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,10.39,2/5/2022
+CX8540,Cathay Pacific,Hong Kong International,Hong Kong,China,3:51 AM,Beijing Capital International,Beijing,China,5.36,9/8/2022
+DL6412,Delta Air Lines,John F. Kennedy International,New York,USA,12:43 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,12.83,12/2/2022
+AA8700,American Airlines,John F. Kennedy International,New York,USA,6:46 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,14.41,3/3/2022
+AF5545,Air France,Charles de Gaulle,Paris,France,10:23 AM,Toronto Pearson,Toronto,Canada,7.35,12/24/2022
+IB1902,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,4:57 PM,Charles de Gaulle,Paris,France,3.98,10/6/2022
+DL4436,Delta Air Lines,John F. Kennedy International,New York,USA,11:59 AM,Bole International,Addis Ababa,Ethiopia,9.03,5/30/2022
+WN7177,Southwest Airlines,Los Angeles International,Los Angeles,USA,2:45 AM,John F. Kennedy International,New York,USA,6.2,6/24/2022
+AI1168,Air India,Indira Gandhi International,Delhi,India,2:25 AM,Dubai International,Dubai,UAE,8.99,8/23/2022
+KL1835,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5:38 AM,Charles de Gaulle,Paris,France,17.46,8/17/2022
+AV5598,Avianca,El Dorado International,Bogotá,Colombia,5:13 AM,O'Hare International,Chicago,USA,9.85,8/30/2022
+NZ8106,Air New Zealand,Auckland Airport,Auckland,New Zealand,8:11 PM,Sydney Airport,Sydney,Australia,11.84,6/1/2022
+SK6775,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,7:52 PM,Charles de Gaulle,Paris,France,22.4,3/30/2022
+BA3483,British Airways,Heathrow,London,UK,2:52 PM,Charles de Gaulle,Paris,France,5.67,12/12/2022
+AM4822,Aeroméxico,Benito Juárez International,Mexico City,Mexico,3:48 PM,John F. Kennedy International,New York,USA,18.15,10/25/2022
+SQ9273,Singapore Airlines,Changi,Singapore,Singapore,4:19 AM,Beijing Capital International,Beijing,China,21.18,3/12/2022
+BA2819,British Airways,Heathrow,London,UK,3:01 PM,Charles de Gaulle,Paris,France,5.3,2/22/2022
+DL8642,Delta Air Lines,John F. Kennedy International,New York,USA,8:17 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,10.65,9/12/2022
+IB4790,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5:04 PM,Charles de Gaulle,Paris,France,22.96,8/2/2022
+SQ4254,Singapore Airlines,Changi,Singapore,Singapore,7:31 AM,Beijing Capital International,Beijing,China,19.29,5/16/2022
+KL6805,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,8:22 AM,Dallas/Fort Worth International,Dallas,USA,6.42,2/27/2022
+WN4624,Southwest Airlines,Los Angeles International,Los Angeles,USA,1:47 AM,San Francisco International,San Francisco,USA,17.8,3/18/2022
+SK4098,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,5:52 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,21.73,4/14/2022
+QF4877,Qantas,Sydney Airport,Sydney,Australia,2:27 PM,Melbourne Airport,Melbourne,Australia,15.67,6/26/2022
+AZ2894,Alitalia,Leonardo da Vinci International,Rome,Italy,4:24 AM,Copenhagen Airport,Copenhagen,Denmark,21.51,12/18/2022
+AZ7651,Alitalia,Leonardo da Vinci International,Rome,Italy,6:16 PM,Charles de Gaulle,Paris,France,6.42,5/17/2022
+AV3765,Avianca,El Dorado International,Bogotá,Colombia,2:36 AM,O'Hare International,Chicago,USA,2.46,7/1/2022
+AV9505,Avianca,El Dorado International,Bogotá,Colombia,4:52 AM,O'Hare International,Chicago,USA,20.23,9/7/2022
+AV9472,Avianca,El Dorado International,Bogotá,Colombia,5:32 AM,Benito Juárez International,Mexico City,Mexico,10.49,12/12/2022
+AI4210,Air India,Indira Gandhi International,Delhi,India,5:48 AM,Chhatrapati Shivaji International,Mumbai,India,18.84,4/6/2022
+UA4758,United Airlines,Los Angeles International,Los Angeles,USA,7:42 PM,San Francisco International,San Francisco,USA,10.39,12/18/2022
+AI6503,Air India,Indira Gandhi International,Delhi,India,4:26 AM,Suvarnabhumi,Bangkok,Thailand,21.7,3/11/2022
+AV1831,Avianca,El Dorado International,Bogotá,Colombia,11:30 PM,Heathrow,London,UK,6.6,12/27/2022
+QF4778,Qantas,Sydney Airport,Sydney,Australia,2:37 AM,Melbourne Airport,Melbourne,Australia,1.44,7/15/2022
+LH3597,Lufthansa,Frankfurt Airport,Frankfurt,Germany,2:37 AM,Los Angeles International,Los Angeles,USA,15.05,8/31/2022
+SK9152,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,4:54 AM,Charles de Gaulle,Paris,France,16.99,3/20/2022
+AZ9170,Alitalia,Leonardo da Vinci International,Rome,Italy,11:01 PM,Charles de Gaulle,Paris,France,4.89,1/16/2022
+NZ9286,Air New Zealand,Auckland Airport,Auckland,New Zealand,10:44 PM,Sydney Airport,Sydney,Australia,16.81,8/12/2022
+CX7264,Cathay Pacific,Hong Kong International,Hong Kong,China,6:26 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,22.41,1/19/2022
+AA8399,American Airlines,John F. Kennedy International,New York,USA,6:31 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,22.49,12/20/2022
+DL6355,Delta Air Lines,John F. Kennedy International,New York,USA,1:26 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,23.78,7/11/2022
+LA8551,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,8:47 PM,Ministro Pistarini International,Buenos Aires,Argentina,13.44,12/11/2022
+AC3232,Air Canada,Toronto Pearson,Toronto,Canada,6:50 AM,John F. Kennedy International,New York,USA,2.1,4/14/2022
+TG3623,Thai Airways,Suvarnabhumi,Bangkok,Thailand,3:44 PM,Chhatrapati Shivaji International,Mumbai,India,16.71,11/22/2022
+LA3827,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,1:29 PM,Ministro Pistarini International,Buenos Aires,Argentina,10.48,12/9/2022
+WN8141,Southwest Airlines,Los Angeles International,Los Angeles,USA,5:17 PM,San Francisco International,San Francisco,USA,12.24,5/1/2022
+IB6789,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,3:30 AM,Zurich Airport,Zurich,Switzerland,18.96,7/27/2022
+AZ9050,Alitalia,Leonardo da Vinci International,Rome,Italy,4:44 PM,Charles de Gaulle,Paris,France,23.01,3/25/2022
+AM6158,Aeroméxico,Benito Juárez International,Mexico City,Mexico,7:05 PM,Los Angeles International,Los Angeles,USA,23.73,6/16/2022
+KL3966,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,11:48 PM,Charles de Gaulle,Paris,France,4.74,5/1/2022
+WN3921,Southwest Airlines,Los Angeles International,Los Angeles,USA,11:10 PM,San Francisco International,San Francisco,USA,23.15,7/10/2022
+KL4907,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,6:48 AM,Frankfurt Airport,Frankfurt,Germany,6.4,4/27/2022
+DL4294,Delta Air Lines,John F. Kennedy International,New York,USA,9:11 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,19.63,3/25/2022
+QR9685,Qatar Airways,Hamad International,Doha,Qatar,3:16 AM,Charles de Gaulle,Paris,France,21.37,8/5/2022
+KL8106,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,6:31 PM,Charles de Gaulle,Paris,France,1.33,4/19/2022
+AF2581,Air France,Charles de Gaulle,Paris,France,5:57 AM,Frankfurt Airport,Frankfurt,Germany,11.22,11/25/2022
+SQ7691,Singapore Airlines,Changi,Singapore,Singapore,4:01 PM,Copenhagen Airport,Copenhagen,Denmark,18.87,2/9/2022
+CX1465,Cathay Pacific,Hong Kong International,Hong Kong,China,3:44 AM,Changi,Singapore,Singapore,7.91,4/24/2022
+LA6492,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,10:44 PM,Ministro Pistarini International,Buenos Aires,Argentina,13.34,7/18/2022
+AF3527,Air France,Charles de Gaulle,Paris,France,1:29 AM,Frankfurt Airport,Frankfurt,Germany,16.01,9/28/2022
+QR1864,Qatar Airways,Hamad International,Doha,Qatar,5:21 PM,Bole International,Addis Ababa,Ethiopia,7.82,9/24/2022
+KL2846,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,8:14 PM,Heathrow,London,UK,23.78,9/23/2022
+EK3918,Emirates,Dubai International,Dubai,UAE,5:00 PM,Kuala Lumpur International,Kuala Lumpur,Malaysia,2.12,7/12/2022
+CX3691,Cathay Pacific,Hong Kong International,Hong Kong,China,4:22 AM,Frankfurt Airport,Frankfurt,Germany,6.67,11/15/2022
+KE3467,Korean Air,Incheon International,Seoul,South Korea,5:44 PM,Bole International,Addis Ababa,Ethiopia,7.38,11/6/2022
+AZ9564,Alitalia,Leonardo da Vinci International,Rome,Italy,9:11 AM,Copenhagen Airport,Copenhagen,Denmark,19.75,6/10/2022
+AI1534,Air India,Indira Gandhi International,Delhi,India,8:02 AM,Chhatrapati Shivaji International,Mumbai,India,22.35,11/17/2022
+AZ5154,Alitalia,Leonardo da Vinci International,Rome,Italy,4:15 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,8.72,4/13/2022
+QF7452,Qantas,Sydney Airport,Sydney,Australia,12:48 PM,Changi,Singapore,Singapore,8.77,10/18/2022
+QF1141,Qantas,Sydney Airport,Sydney,Australia,12:43 PM,Melbourne Airport,Melbourne,Australia,23.94,6/26/2022
+LA1090,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,2:38 AM,Ministro Pistarini International,Buenos Aires,Argentina,21.17,9/2/2022
+SQ4766,Singapore Airlines,Changi,Singapore,Singapore,6:00 PM,Beijing Capital International,Beijing,China,2.88,10/28/2022
+TG1200,Thai Airways,Suvarnabhumi,Bangkok,Thailand,11:12 PM,Changi,Singapore,Singapore,21.8,12/10/2022
+SQ8152,Singapore Airlines,Changi,Singapore,Singapore,11:52 AM,Beijing Capital International,Beijing,China,8.83,5/11/2022
+UA5661,United Airlines,Los Angeles International,Los Angeles,USA,9:19 PM,San Francisco International,San Francisco,USA,6.34,6/15/2022
+AZ5690,Alitalia,Leonardo da Vinci International,Rome,Italy,4:57 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5.58,8/14/2022
+AC2767,Air Canada,Toronto Pearson,Toronto,Canada,10:17 PM,John F. Kennedy International,New York,USA,12.25,1/17/2022
+WN3613,Southwest Airlines,Los Angeles International,Los Angeles,USA,1:57 PM,San Francisco International,San Francisco,USA,17.21,10/7/2022
+QF8711,Qantas,Sydney Airport,Sydney,Australia,2:58 AM,Melbourne Airport,Melbourne,Australia,7.07,6/4/2022
+KE1593,Korean Air,Incheon International,Seoul,South Korea,2:27 AM,Haneda,Tokyo,Japan,9.67,5/29/2022
+AC1049,Air Canada,Toronto Pearson,Toronto,Canada,12:08 AM,John F. Kennedy International,New York,USA,10.87,11/17/2022
+NH7775,All Nippon Airways,Haneda,Tokyo,Japan,2:16 AM,Incheon International,Seoul,South Korea,17.35,11/6/2022
+SK3030,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,2:35 AM,Charles de Gaulle,Paris,France,17.94,4/12/2022
+AI3512,Air India,Indira Gandhi International,Delhi,India,2:34 AM,Chhatrapati Shivaji International,Mumbai,India,18.05,12/21/2022
+AA1719,American Airlines,John F. Kennedy International,New York,USA,11:30 PM,Miami International,Miami,USA,20.69,4/14/2022
+QR4927,Qatar Airways,Hamad International,Doha,Qatar,10:07 PM,Bole International,Addis Ababa,Ethiopia,21.93,8/15/2022
+ET1905,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,2:56 AM,Hamad International,Doha,Qatar,6.88,4/25/2022
+SK2088,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,8:46 PM,Charles de Gaulle,Paris,France,3.48,8/5/2022
+DL9764,Delta Air Lines,John F. Kennedy International,New York,USA,10:36 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,13.1,11/18/2022
+CX8540,Cathay Pacific,Hong Kong International,Hong Kong,China,5:50 PM,Beijing Capital International,Beijing,China,21.31,6/3/2022
+KL7951,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,9:52 AM,Charles de Gaulle,Paris,France,11.26,7/21/2022
+SQ5685,Singapore Airlines,Changi,Singapore,Singapore,8:32 AM,El Dorado International,Bogotá,Colombia,17.19,4/24/2022
+AA4623,American Airlines,John F. Kennedy International,New York,USA,11:58 AM,Dallas/Fort Worth International,Dallas,USA,20.15,3/11/2022
+UA9030,United Airlines,Los Angeles International,Los Angeles,USA,6:06 AM,San Francisco International,San Francisco,USA,10.92,1/15/2022
+SK9048,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,11:48 PM,Charles de Gaulle,Paris,France,10.27,6/20/2022
+BA8723,British Airways,Heathrow,London,UK,4:48 PM,Charles de Gaulle,Paris,France,4.37,7/29/2022
+SA3472,South African Airways,O.R. Tambo International,Johannesburg,South Africa,5:52 PM,São Paulo/Guarulhos International,São Paulo,Brazil,20.89,6/8/2022
+KE9265,Korean Air,Incheon International,Seoul,South Korea,3:59 PM,Haneda,Tokyo,Japan,17.53,5/17/2022
+BA3790,British Airways,Heathrow,London,UK,10:49 AM,Charles de Gaulle,Paris,France,3.89,11/24/2022
+CX3703,Cathay Pacific,Hong Kong International,Hong Kong,China,7:15 PM,Changi,Singapore,Singapore,9.76,8/3/2022
+LH3202,Lufthansa,Frankfurt Airport,Frankfurt,Germany,8:19 PM,Charles de Gaulle,Paris,France,7.53,10/25/2022
+EK8848,Emirates,Dubai International,Dubai,UAE,4:04 AM,Logan International,Boston,USA,22.52,4/24/2022
+EK6651,Emirates,Dubai International,Dubai,UAE,5:36 PM,Vienna International,Vienna,Austria,1.79,10/5/2022
+KE1770,Korean Air,Incheon International,Seoul,South Korea,12:59 AM,Jomo Kenyatta International,Nairobi,Kenya,19.85,9/27/2022
+DL4980,Delta Air Lines,John F. Kennedy International,New York,USA,12:40 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,8.13,9/26/2022
+LA5082,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,7:53 PM,Ministro Pistarini International,Buenos Aires,Argentina,6.03,11/3/2022
+DL5104,Delta Air Lines,John F. Kennedy International,New York,USA,3:14 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,12.66,5/29/2022
+AI6971,Air India,Indira Gandhi International,Delhi,India,11:58 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,4.87,3/8/2022
+LH5685,Lufthansa,Frankfurt Airport,Frankfurt,Germany,7:04 AM,Stockholm Arlanda,Stockholm,Sweden,21.04,10/9/2022
+AI5832,Air India,Indira Gandhi International,Delhi,India,7:38 PM,Chhatrapati Shivaji International,Mumbai,India,17.19,12/10/2022
+AZ5395,Alitalia,Leonardo da Vinci International,Rome,Italy,1:03 PM,Cape Town International,Cape Town,South Africa,20.92,11/19/2022
+AC5659,Air Canada,Toronto Pearson,Toronto,Canada,9:50 AM,John F. Kennedy International,New York,USA,7.92,2/9/2022
+QF3855,Qantas,Sydney Airport,Sydney,Australia,5:12 PM,Melbourne Airport,Melbourne,Australia,12.31,12/1/2022
+IB2634,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,11:07 PM,Jomo Kenyatta International,Nairobi,Kenya,6.48,6/13/2022
+ET5592,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,4:01 AM,Hamad International,Doha,Qatar,17.75,4/27/2022
+AA7865,American Airlines,John F. Kennedy International,New York,USA,10:35 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,20.37,2/24/2022
+BA2345,British Airways,Heathrow,London,UK,11:14 PM,Charles de Gaulle,Paris,France,4.52,3/26/2022
+LH5850,Lufthansa,Frankfurt Airport,Frankfurt,Germany,10:17 PM,Charles de Gaulle,Paris,France,9.0,8/1/2022
+SQ2457,Singapore Airlines,Changi,Singapore,Singapore,8:56 PM,Beijing Capital International,Beijing,China,6.65,11/18/2022
+AZ4787,Alitalia,Leonardo da Vinci International,Rome,Italy,9:47 AM,Miami International,Miami,USA,1.25,3/8/2022
+KL3076,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,4:52 PM,Cape Town International,Cape Town,South Africa,9.19,11/16/2022
+UA6061,United Airlines,Los Angeles International,Los Angeles,USA,3:18 PM,Vancouver International,Vancouver,Canada,19.64,12/26/2022
+AF4803,Air France,Charles de Gaulle,Paris,France,1:57 PM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,9.8,11/29/2022
+SQ7311,Singapore Airlines,Changi,Singapore,Singapore,8:06 PM,Beijing Capital International,Beijing,China,16.34,7/24/2022
+LH1345,Lufthansa,Frankfurt Airport,Frankfurt,Germany,12:20 AM,Leonardo da Vinci International,Rome,Italy,6.57,6/24/2022
+AI7886,Air India,Indira Gandhi International,Delhi,India,11:05 AM,Chhatrapati Shivaji International,Mumbai,India,17.4,11/5/2022
+LA4848,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,8:48 AM,Ministro Pistarini International,Buenos Aires,Argentina,17.41,3/24/2022
+ET9810,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,1:01 AM,Hamad International,Doha,Qatar,11.85,11/5/2022
+NH2007,All Nippon Airways,Haneda,Tokyo,Japan,9:57 AM,Incheon International,Seoul,South Korea,22.02,3/24/2022
+ET6720,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,10:29 PM,Vienna International,Vienna,Austria,11.38,9/12/2022
+KL1984,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5:16 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,16.18,12/17/2022
+TG3007,Thai Airways,Suvarnabhumi,Bangkok,Thailand,11:22 AM,Changi,Singapore,Singapore,17.49,8/8/2022
+BA8723,British Airways,Heathrow,London,UK,10:54 AM,Charles de Gaulle,Paris,France,8.39,6/22/2022
+KE3373,Korean Air,Incheon International,Seoul,South Korea,5:36 AM,Melbourne Airport,Melbourne,Australia,23.35,10/14/2022
+AZ9175,Alitalia,Leonardo da Vinci International,Rome,Italy,3:06 AM,Charles de Gaulle,Paris,France,21.78,3/13/2022
+EK2700,Emirates,Dubai International,Dubai,UAE,7:30 PM,Hamad International,Doha,Qatar,5.25,6/23/2022
+NH1887,All Nippon Airways,Haneda,Tokyo,Japan,1:32 PM,Copenhagen Airport,Copenhagen,Denmark,2.0,3/18/2022
+DL8854,Delta Air Lines,John F. Kennedy International,New York,USA,2:20 AM,Miami International,Miami,USA,18.49,11/6/2022
+SQ1526,Singapore Airlines,Changi,Singapore,Singapore,2:03 AM,Kuala Lumpur International,Kuala Lumpur,Malaysia,19.01,8/1/2022
+AC5834,Air Canada,Toronto Pearson,Toronto,Canada,7:07 PM,John F. Kennedy International,New York,USA,3.04,11/10/2022
+UA3766,United Airlines,Los Angeles International,Los Angeles,USA,7:34 PM,Seattle-Tacoma International,Seattle,USA,9.53,10/25/2022
+AI6503,Air India,Indira Gandhi International,Delhi,India,12:36 AM,Suvarnabhumi,Bangkok,Thailand,22.1,10/8/2022
+KL9046,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,4:58 AM,Charles de Gaulle,Paris,France,18.69,9/9/2022
+SK1914,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,1:00 PM,Charles de Gaulle,Paris,France,7.0,10/31/2022
+IB3960,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5:46 PM,Charles de Gaulle,Paris,France,22.89,7/12/2022
+WN9686,Southwest Airlines,Los Angeles International,Los Angeles,USA,10:18 AM,Dallas/Fort Worth International,Dallas,USA,16.63,11/30/2022
+AF7550,Air France,Charles de Gaulle,Paris,France,3:02 AM,Leonardo da Vinci International,Rome,Italy,6.69,5/24/2022
+SK6775,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,3:39 PM,Charles de Gaulle,Paris,France,5.2,4/21/2022
+QR4567,Qatar Airways,Hamad International,Doha,Qatar,6:43 PM,Bole International,Addis Ababa,Ethiopia,18.73,2/25/2022
+AV2070,Avianca,El Dorado International,Bogotá,Colombia,6:34 PM,O'Hare International,Chicago,USA,4.27,12/14/2022
+AV3765,Avianca,El Dorado International,Bogotá,Colombia,12:00 PM,O'Hare International,Chicago,USA,19.66,11/3/2022
+NH6825,All Nippon Airways,Haneda,Tokyo,Japan,8:24 AM,Kuala Lumpur International,Kuala Lumpur,Malaysia,2.99,1/22/2022
+QR1805,Qatar Airways,Hamad International,Doha,Qatar,3:49 AM,Bole International,Addis Ababa,Ethiopia,23.22,3/22/2022
+UA2198,United Airlines,Los Angeles International,Los Angeles,USA,5:04 AM,Vancouver International,Vancouver,Canada,14.8,7/14/2022
+BA1708,British Airways,Heathrow,London,UK,7:30 AM,Charles de Gaulle,Paris,France,13.56,12/10/2022
+SA2954,South African Airways,O.R. Tambo International,Johannesburg,South Africa,12:32 PM,Charles de Gaulle,Paris,France,12.71,9/30/2022
+QF1141,Qantas,Sydney Airport,Sydney,Australia,6:04 AM,Melbourne Airport,Melbourne,Australia,11.21,12/23/2022
+NZ3355,Air New Zealand,Auckland Airport,Auckland,New Zealand,1:09 AM,Haneda,Tokyo,Japan,12.08,10/7/2022
+SA7749,South African Airways,O.R. Tambo International,Johannesburg,South Africa,10:19 PM,Charles de Gaulle,Paris,France,20.99,6/22/2022
+NZ5223,Air New Zealand,Auckland Airport,Auckland,New Zealand,5:54 PM,Haneda,Tokyo,Japan,6.97,9/13/2022
+CX3155,Cathay Pacific,Hong Kong International,Hong Kong,China,3:41 AM,Changi,Singapore,Singapore,18.69,3/17/2022
+IB5029,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,6:26 PM,Charles de Gaulle,Paris,France,6.8,7/5/2022
+BA4494,British Airways,Heathrow,London,UK,3:58 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5.13,4/10/2022
+QR3194,Qatar Airways,Hamad International,Doha,Qatar,3:28 AM,Bole International,Addis Ababa,Ethiopia,3.17,12/28/2022
+SK9921,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,5:16 PM,Charles de Gaulle,Paris,France,22.09,1/14/2022
+EK4968,Emirates,Dubai International,Dubai,UAE,4:20 PM,Jomo Kenyatta International,Nairobi,Kenya,3.3,1/6/2022
+NH7338,All Nippon Airways,Haneda,Tokyo,Japan,1:43 PM,Incheon International,Seoul,South Korea,2.73,5/4/2022
+WN8596,Southwest Airlines,Los Angeles International,Los Angeles,USA,11:21 PM,San Francisco International,San Francisco,USA,12.97,2/2/2022
+SK5087,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,5:20 AM,Charles de Gaulle,Paris,France,1.52,10/3/2022
+AZ2999,Alitalia,Leonardo da Vinci International,Rome,Italy,10:01 AM,Charles de Gaulle,Paris,France,16.12,6/30/2022
+SA7873,South African Airways,O.R. Tambo International,Johannesburg,South Africa,1:35 PM,Logan International,Boston,USA,6.76,8/9/2022
+SA8464,South African Airways,O.R. Tambo International,Johannesburg,South Africa,9:57 AM,Charles de Gaulle,Paris,France,19.23,2/20/2022
+QF9271,Qantas,Sydney Airport,Sydney,Australia,12:01 AM,Melbourne Airport,Melbourne,Australia,10.63,1/1/2022
+AA9129,American Airlines,John F. Kennedy International,New York,USA,5:03 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,18.69,3/8/2022
+UA9709,United Airlines,Los Angeles International,Los Angeles,USA,3:18 PM,San Francisco International,San Francisco,USA,23.07,5/19/2022
+NH4965,All Nippon Airways,Haneda,Tokyo,Japan,12:28 PM,Incheon International,Seoul,South Korea,9.22,5/4/2022
+QR9095,Qatar Airways,Hamad International,Doha,Qatar,10:37 AM,Charles de Gaulle,Paris,France,3.36,7/28/2022
+NH4286,All Nippon Airways,Haneda,Tokyo,Japan,12:33 PM,San Francisco International,San Francisco,USA,3.19,12/30/2022
+BA1044,British Airways,Heathrow,London,UK,9:25 AM,Charles de Gaulle,Paris,France,17.83,7/6/2022
+AF7087,Air France,Charles de Gaulle,Paris,France,6:11 AM,Frankfurt Airport,Frankfurt,Germany,19.33,3/31/2022
+UA1618,United Airlines,Los Angeles International,Los Angeles,USA,7:10 PM,San Francisco International,San Francisco,USA,17.29,9/18/2022
+KL4658,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,1:12 AM,Charles de Gaulle,Paris,France,10.52,2/5/2022
+SQ5441,Singapore Airlines,Changi,Singapore,Singapore,10:06 AM,Beijing Capital International,Beijing,China,5.48,4/6/2022
+AA5136,American Airlines,John F. Kennedy International,New York,USA,5:51 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,6.92,9/24/2022
+NH3774,All Nippon Airways,Haneda,Tokyo,Japan,5:09 AM,Changi,Singapore,Singapore,6.54,9/22/2022
+IB3568,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,3:11 PM,Logan International,Boston,USA,19.54,3/4/2022
+BA8525,British Airways,Heathrow,London,UK,9:02 AM,Charles de Gaulle,Paris,France,16.68,6/12/2022
+AI1615,Air India,Indira Gandhi International,Delhi,India,6:33 PM,Chhatrapati Shivaji International,Mumbai,India,9.04,5/7/2022
+ET3931,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,9:25 AM,Cairo International,Cairo,Egypt,22.96,7/22/2022
+AZ4962,Alitalia,Leonardo da Vinci International,Rome,Italy,3:22 AM,Charles de Gaulle,Paris,France,13.98,8/27/2022
+IB5603,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,3:53 PM,Indira Gandhi International,Delhi,India,9.7,8/16/2022
+BA7701,British Airways,Heathrow,London,UK,6:47 AM,São Paulo/Guarulhos International,São Paulo,Brazil,2.68,10/31/2022
+SK3845,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,5:19 PM,Charles de Gaulle,Paris,France,18.94,2/17/2022
+LA1344,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,12:59 PM,Ministro Pistarini International,Buenos Aires,Argentina,7.02,6/23/2022
+WN2597,Southwest Airlines,Los Angeles International,Los Angeles,USA,11:04 AM,San Francisco International,San Francisco,USA,18.54,7/12/2022
+LH6057,Lufthansa,Frankfurt Airport,Frankfurt,Germany,5:40 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,4.28,9/10/2022
+TG1200,Thai Airways,Suvarnabhumi,Bangkok,Thailand,8:46 AM,Changi,Singapore,Singapore,5.43,3/25/2022
+AM4377,Aeroméxico,Benito Juárez International,Mexico City,Mexico,5:08 AM,O'Hare International,Chicago,USA,3.06,9/12/2022
+KL7370,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,4:24 PM,Charles de Gaulle,Paris,France,18.77,3/21/2022
+SQ5103,Singapore Airlines,Changi,Singapore,Singapore,6:12 PM,Beijing Capital International,Beijing,China,3.16,3/31/2022
+IB2906,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,7:10 AM,Charles de Gaulle,Paris,France,6.49,5/26/2022
+KE9732,Korean Air,Incheon International,Seoul,South Korea,10:33 AM,Haneda,Tokyo,Japan,22.05,7/18/2022
+TG3895,Thai Airways,Suvarnabhumi,Bangkok,Thailand,6:35 AM,Beijing Capital International,Beijing,China,16.93,12/23/2022
+WN4492,Southwest Airlines,Los Angeles International,Los Angeles,USA,12:30 AM,Suvarnabhumi,Bangkok,Thailand,18.18,7/12/2022
+SA7702,South African Airways,O.R. Tambo International,Johannesburg,South Africa,11:37 PM,Charles de Gaulle,Paris,France,19.1,9/8/2022
+UA7314,United Airlines,Los Angeles International,Los Angeles,USA,5:31 PM,San Francisco International,San Francisco,USA,1.78,5/17/2022
+SQ5198,Singapore Airlines,Changi,Singapore,Singapore,5:26 AM,Beijing Capital International,Beijing,China,9.79,1/23/2022
+KE5891,Korean Air,Incheon International,Seoul,South Korea,3:02 AM,Haneda,Tokyo,Japan,21.51,10/12/2022
+LH2110,Lufthansa,Frankfurt Airport,Frankfurt,Germany,5:37 AM,Charles de Gaulle,Paris,France,10.39,2/25/2022
+AI4455,Air India,Indira Gandhi International,Delhi,India,8:56 PM,Chhatrapati Shivaji International,Mumbai,India,19.95,3/3/2022
+KE3373,Korean Air,Incheon International,Seoul,South Korea,6:15 AM,Melbourne Airport,Melbourne,Australia,20.14,3/7/2022
+CX5757,Cathay Pacific,Hong Kong International,Hong Kong,China,10:10 PM,Changi,Singapore,Singapore,11.34,9/21/2022
+AZ6367,Alitalia,Leonardo da Vinci International,Rome,Italy,11:07 AM,Charles de Gaulle,Paris,France,21.86,5/12/2022
+AA2358,American Airlines,John F. Kennedy International,New York,USA,9:00 PM,Vancouver International,Vancouver,Canada,11.58,11/8/2022
+SQ4603,Singapore Airlines,Changi,Singapore,Singapore,9:05 PM,Beijing Capital International,Beijing,China,8.0,11/22/2022
+QR9685,Qatar Airways,Hamad International,Doha,Qatar,11:48 AM,Charles de Gaulle,Paris,France,2.73,11/5/2022
+QR5811,Qatar Airways,Hamad International,Doha,Qatar,1:09 PM,Bole International,Addis Ababa,Ethiopia,17.22,10/5/2022
+BA5778,British Airways,Heathrow,London,UK,8:12 PM,Charles de Gaulle,Paris,France,2.6,8/8/2022
+SA9625,South African Airways,O.R. Tambo International,Johannesburg,South Africa,12:24 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,12.44,11/25/2022
+AZ6720,Alitalia,Leonardo da Vinci International,Rome,Italy,9:29 AM,Cairo International,Cairo,Egypt,6.22,7/25/2022
+IB8996,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,8:32 AM,Charles de Gaulle,Paris,France,10.47,11/23/2022
+AA3272,American Airlines,John F. Kennedy International,New York,USA,5:21 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,20.88,10/30/2022
+AA5996,American Airlines,John F. Kennedy International,New York,USA,8:51 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,17.65,11/14/2022
+QR5924,Qatar Airways,Hamad International,Doha,Qatar,9:11 AM,Bole International,Addis Ababa,Ethiopia,3.19,11/16/2022
+TG5210,Thai Airways,Suvarnabhumi,Bangkok,Thailand,10:52 PM,Beijing Capital International,Beijing,China,7.1,1/3/2022
+QF5189,Qantas,Sydney Airport,Sydney,Australia,11:30 PM,Melbourne Airport,Melbourne,Australia,15.89,9/3/2022
+SQ9811,Singapore Airlines,Changi,Singapore,Singapore,9:56 PM,Kuala Lumpur International,Kuala Lumpur,Malaysia,13.54,7/17/2022
+QF3525,Qantas,Sydney Airport,Sydney,Australia,12:48 PM,Melbourne Airport,Melbourne,Australia,10.55,5/4/2022
+QF8415,Qantas,Sydney Airport,Sydney,Australia,12:33 PM,Haneda,Tokyo,Japan,19.03,4/11/2022
+NZ3376,Air New Zealand,Auckland Airport,Auckland,New Zealand,2:24 PM,Brisbane Airport,Brisbane,Australia,14.11,2/15/2022
+AZ6460,Alitalia,Leonardo da Vinci International,Rome,Italy,3:08 PM,Charles de Gaulle,Paris,France,9.17,3/14/2022
+TG5038,Thai Airways,Suvarnabhumi,Bangkok,Thailand,3:16 PM,Changi,Singapore,Singapore,5.94,7/23/2022
+ET8238,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,1:00 PM,Hamad International,Doha,Qatar,3.62,5/12/2022
+AM2164,Aeroméxico,Benito Juárez International,Mexico City,Mexico,11:33 PM,Heathrow,London,UK,1.66,5/24/2022
+SQ9336,Singapore Airlines,Changi,Singapore,Singapore,1:18 PM,Beijing Capital International,Beijing,China,15.4,10/18/2022
+SK4886,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,7:14 AM,Charles de Gaulle,Paris,France,5.22,9/26/2022
+WN7040,Southwest Airlines,Los Angeles International,Los Angeles,USA,10:38 AM,Arturo Merino Benítez International,Santiago,Chile,9.75,12/15/2022
+AC9505,Air Canada,Toronto Pearson,Toronto,Canada,7:27 AM,John F. Kennedy International,New York,USA,3.31,11/13/2022
+LH4956,Lufthansa,Frankfurt Airport,Frankfurt,Germany,6:54 PM,Stockholm Arlanda,Stockholm,Sweden,15.9,10/18/2022
+ET8685,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,10:46 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5.46,11/24/2022
+NZ2873,Air New Zealand,Auckland Airport,Auckland,New Zealand,12:21 PM,Melbourne Airport,Melbourne,Australia,9.07,9/17/2022
+WN7674,Southwest Airlines,Los Angeles International,Los Angeles,USA,3:37 AM,San Francisco International,San Francisco,USA,23.5,9/28/2022
+AV9047,Avianca,El Dorado International,Bogotá,Colombia,3:46 PM,São Paulo/Guarulhos International,São Paulo,Brazil,20.67,2/27/2022
+NZ9504,Air New Zealand,Auckland Airport,Auckland,New Zealand,2:43 PM,Sydney Airport,Sydney,Australia,4.13,9/20/2022
+QF1378,Qantas,Sydney Airport,Sydney,Australia,2:51 PM,Incheon International,Seoul,South Korea,16.53,7/14/2022
+BA9664,British Airways,Heathrow,London,UK,7:15 PM,Charles de Gaulle,Paris,France,19.25,12/16/2022
+NZ5122,Air New Zealand,Auckland Airport,Auckland,New Zealand,8:10 AM,Sydney Airport,Sydney,Australia,3.88,10/27/2022
+AV2901,Avianca,El Dorado International,Bogotá,Colombia,9:22 PM,São Paulo/Guarulhos International,São Paulo,Brazil,20.98,11/4/2022
+WN8342,Southwest Airlines,Los Angeles International,Los Angeles,USA,4:01 PM,Denver International,Denver,USA,9.98,2/8/2022
+AF6346,Air France,Charles de Gaulle,Paris,France,9:19 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,15.61,9/13/2022
+SA2730,South African Airways,O.R. Tambo International,Johannesburg,South Africa,1:15 PM,Charles de Gaulle,Paris,France,22.4,5/10/2022
+SA2712,South African Airways,O.R. Tambo International,Johannesburg,South Africa,6:37 PM,Charles de Gaulle,Paris,France,11.21,4/10/2022
+AI5363,Air India,Indira Gandhi International,Delhi,India,9:11 AM,Chhatrapati Shivaji International,Mumbai,India,17.93,10/11/2022
+WN5430,Southwest Airlines,Los Angeles International,Los Angeles,USA,9:56 PM,San Francisco International,San Francisco,USA,14.58,3/26/2022
+SA8035,South African Airways,O.R. Tambo International,Johannesburg,South Africa,3:30 PM,Charles de Gaulle,Paris,France,20.02,8/23/2022
+DL1278,Delta Air Lines,John F. Kennedy International,New York,USA,5:53 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,5.83,12/24/2022
+SK8764,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,1:25 AM,Bole International,Addis Ababa,Ethiopia,4.29,1/20/2022
+QR5800,Qatar Airways,Hamad International,Doha,Qatar,1:54 AM,Bole International,Addis Ababa,Ethiopia,9.42,9/23/2022
+KE4681,Korean Air,Incheon International,Seoul,South Korea,8:20 AM,Suvarnabhumi,Bangkok,Thailand,7.18,2/25/2022
+AC9069,Air Canada,Toronto Pearson,Toronto,Canada,1:53 AM,Logan International,Boston,USA,9.98,3/18/2022
+NH9924,All Nippon Airways,Haneda,Tokyo,Japan,8:56 AM,Incheon International,Seoul,South Korea,3.76,3/8/2022
+UA1878,United Airlines,Los Angeles International,Los Angeles,USA,3:00 PM,Dubai International,Dubai,UAE,12.83,1/6/2022
+NH6679,All Nippon Airways,Haneda,Tokyo,Japan,2:04 PM,Incheon International,Seoul,South Korea,21.17,5/8/2022
+AM5247,Aeroméxico,Benito Juárez International,Mexico City,Mexico,11:01 PM,O'Hare International,Chicago,USA,1.03,11/26/2022
+KL7108,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,12:45 PM,Cape Town International,Cape Town,South Africa,13.13,4/17/2022
+UA6219,United Airlines,Los Angeles International,Los Angeles,USA,9:51 AM,San Francisco International,San Francisco,USA,9.81,8/7/2022
+AF6875,Air France,Charles de Gaulle,Paris,France,3:54 PM,Melbourne Airport,Melbourne,Australia,8.15,3/4/2022
+TG4328,Thai Airways,Suvarnabhumi,Bangkok,Thailand,8:18 PM,Changi,Singapore,Singapore,10.94,4/25/2022
+SQ3555,Singapore Airlines,Changi,Singapore,Singapore,12:58 PM,Beijing Capital International,Beijing,China,6.37,1/19/2022
+AF7307,Air France,Charles de Gaulle,Paris,France,3:21 AM,Frankfurt Airport,Frankfurt,Germany,10.09,1/18/2022
+ET5032,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,12:09 AM,Hamad International,Doha,Qatar,6.51,11/11/2022
+QF5669,Qantas,Sydney Airport,Sydney,Australia,3:48 AM,Haneda,Tokyo,Japan,22.23,9/8/2022
+LH2851,Lufthansa,Frankfurt Airport,Frankfurt,Germany,12:44 AM,Charles de Gaulle,Paris,France,16.06,9/27/2022
+WN2152,Southwest Airlines,Los Angeles International,Los Angeles,USA,4:20 PM,San Francisco International,San Francisco,USA,3.21,3/1/2022
+IB6405,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,12:19 AM,Charles de Gaulle,Paris,France,6.63,11/12/2022
+KL9596,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,3:57 PM,Charles de Gaulle,Paris,France,4.78,11/16/2022
+BA5129,British Airways,Heathrow,London,UK,4:23 AM,Charles de Gaulle,Paris,France,1.13,4/1/2022
+SQ7113,Singapore Airlines,Changi,Singapore,Singapore,2:08 AM,O'Hare International,Chicago,USA,6.01,9/2/2022
+EK2641,Emirates,Dubai International,Dubai,UAE,11:05 PM,Hamad International,Doha,Qatar,23.36,4/17/2022
+KE8393,Korean Air,Incheon International,Seoul,South Korea,7:21 AM,Hong Kong International,Hong Kong,China,20.98,8/28/2022
+NZ2829,Air New Zealand,Auckland Airport,Auckland,New Zealand,5:34 PM,Haneda,Tokyo,Japan,7.11,12/13/2022
+EK6819,Emirates,Dubai International,Dubai,UAE,5:19 PM,Hamad International,Doha,Qatar,17.25,9/27/2022
+SK4312,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,2:13 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,9.64,8/31/2022
+NZ5791,Air New Zealand,Auckland Airport,Auckland,New Zealand,10:52 AM,Toronto Pearson,Toronto,Canada,13.76,4/12/2022
+AM4164,Aeroméxico,Benito Juárez International,Mexico City,Mexico,7:08 AM,O'Hare International,Chicago,USA,22.81,7/2/2022
+AI5535,Air India,Indira Gandhi International,Delhi,India,12:59 AM,Chhatrapati Shivaji International,Mumbai,India,4.34,12/25/2022
+AZ6460,Alitalia,Leonardo da Vinci International,Rome,Italy,3:39 PM,Charles de Gaulle,Paris,France,22.55,8/14/2022
+AI8241,Air India,Indira Gandhi International,Delhi,India,9:41 AM,Frankfurt Airport,Frankfurt,Germany,10.99,4/11/2022
+NH3518,All Nippon Airways,Haneda,Tokyo,Japan,10:23 PM,Indira Gandhi International,Delhi,India,9.15,9/27/2022
+AF5759,Air France,Charles de Gaulle,Paris,France,7:08 PM,Frankfurt Airport,Frankfurt,Germany,9.05,8/1/2022
+KE3996,Korean Air,Incheon International,Seoul,South Korea,3:57 PM,Haneda,Tokyo,Japan,8.53,7/6/2022
+KL8812,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,7:44 AM,Charles de Gaulle,Paris,France,5.85,5/11/2022
+DL6866,Delta Air Lines,John F. Kennedy International,New York,USA,3:30 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,4.92,7/25/2022
+SQ9269,Singapore Airlines,Changi,Singapore,Singapore,7:31 PM,Beijing Capital International,Beijing,China,14.03,2/28/2022
+EK2269,Emirates,Dubai International,Dubai,UAE,6:17 AM,Hamad International,Doha,Qatar,17.85,9/16/2022
+NH1262,All Nippon Airways,Haneda,Tokyo,Japan,1:46 PM,Incheon International,Seoul,South Korea,8.13,10/17/2022
+NZ9000,Air New Zealand,Auckland Airport,Auckland,New Zealand,3:17 AM,Munich Airport,Munich,Germany,14.09,8/22/2022
+WN6914,Southwest Airlines,Los Angeles International,Los Angeles,USA,9:25 AM,Toronto Pearson,Toronto,Canada,19.24,9/21/2022
+CX1163,Cathay Pacific,Hong Kong International,Hong Kong,China,10:28 AM,Changi,Singapore,Singapore,3.66,3/28/2022
+SQ8523,Singapore Airlines,Changi,Singapore,Singapore,5:27 PM,Kuala Lumpur International,Kuala Lumpur,Malaysia,22.66,10/21/2022
+LH2110,Lufthansa,Frankfurt Airport,Frankfurt,Germany,7:40 PM,Charles de Gaulle,Paris,France,19.56,2/11/2022
+QR7416,Qatar Airways,Hamad International,Doha,Qatar,6:28 PM,Suvarnabhumi,Bangkok,Thailand,18.41,6/26/2022
+AA4866,American Airlines,John F. Kennedy International,New York,USA,10:03 PM,Miami International,Miami,USA,21.93,4/24/2022
+ET2639,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,3:12 PM,Hamad International,Doha,Qatar,2.17,3/11/2022
+LA6956,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,7:24 PM,Ministro Pistarini International,Buenos Aires,Argentina,20.84,5/14/2022
+NZ9667,Air New Zealand,Auckland Airport,Auckland,New Zealand,6:26 PM,Hong Kong International,Hong Kong,China,20.51,12/1/2022
+QR9986,Qatar Airways,Hamad International,Doha,Qatar,6:54 AM,Bole International,Addis Ababa,Ethiopia,9.7,9/10/2022
+WN4544,Southwest Airlines,Los Angeles International,Los Angeles,USA,5:20 PM,San Francisco International,San Francisco,USA,20.55,8/11/2022
+UA4283,United Airlines,Los Angeles International,Los Angeles,USA,12:08 PM,San Francisco International,San Francisco,USA,21.31,4/5/2022
+EK2123,Emirates,Dubai International,Dubai,UAE,9:29 PM,Jomo Kenyatta International,Nairobi,Kenya,22.71,6/14/2022
+AC1314,Air Canada,Toronto Pearson,Toronto,Canada,6:07 AM,Logan International,Boston,USA,15.08,6/20/2022
+TG9254,Thai Airways,Suvarnabhumi,Bangkok,Thailand,6:44 AM,Beijing Capital International,Beijing,China,14.94,2/18/2022
+IB8280,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,9:47 AM,Munich Airport,Munich,Germany,18.86,10/11/2022
+SQ2544,Singapore Airlines,Changi,Singapore,Singapore,3:00 AM,Beijing Capital International,Beijing,China,6.55,4/18/2022
+IB4367,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,1:41 AM,São Paulo/Guarulhos International,São Paulo,Brazil,16.75,4/14/2022
+AA6702,American Airlines,John F. Kennedy International,New York,USA,1:51 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,12.39,6/22/2022
+AZ5395,Alitalia,Leonardo da Vinci International,Rome,Italy,12:54 AM,Cape Town International,Cape Town,South Africa,11.87,6/30/2022
+NZ6084,Air New Zealand,Auckland Airport,Auckland,New Zealand,5:18 AM,Sydney Airport,Sydney,Australia,18.27,4/9/2022
+SK9628,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,11:38 AM,Charles de Gaulle,Paris,France,1.92,3/4/2022
+LH2907,Lufthansa,Frankfurt Airport,Frankfurt,Germany,3:59 AM,Charles de Gaulle,Paris,France,17.13,10/12/2022
+SQ4019,Singapore Airlines,Changi,Singapore,Singapore,12:39 PM,Beijing Capital International,Beijing,China,13.0,2/5/2022
+AM7741,Aeroméxico,Benito Juárez International,Mexico City,Mexico,1:35 AM,Logan International,Boston,USA,1.12,3/2/2022
+SQ6592,Singapore Airlines,Changi,Singapore,Singapore,6:59 PM,Incheon International,Seoul,South Korea,22.13,4/22/2022
+KL2810,KLM Royal Dutch Airlines,Amsterdam Airport Schiphol,Amsterdam,Netherlands,12:18 AM,Charles de Gaulle,Paris,France,21.55,6/13/2022
+WN5669,Southwest Airlines,Los Angeles International,Los Angeles,USA,8:40 AM,San Francisco International,San Francisco,USA,17.54,10/9/2022
+AI5614,Air India,Indira Gandhi International,Delhi,India,10:18 AM,Charles de Gaulle,Paris,France,10.87,12/4/2022
+AZ1141,Alitalia,Leonardo da Vinci International,Rome,Italy,12:39 AM,Charles de Gaulle,Paris,France,19.38,12/4/2022
+AA5371,American Airlines,John F. Kennedy International,New York,USA,12:21 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,14.59,3/12/2022
+AV8487,Avianca,El Dorado International,Bogotá,Colombia,1:54 PM,O'Hare International,Chicago,USA,10.0,9/24/2022
+AV5118,Avianca,El Dorado International,Bogotá,Colombia,10:24 PM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,8.72,1/14/2022
+NZ7385,Air New Zealand,Auckland Airport,Auckland,New Zealand,5:00 AM,Sydney Airport,Sydney,Australia,8.32,6/29/2022
+LH6786,Lufthansa,Frankfurt Airport,Frankfurt,Germany,8:46 AM,Jomo Kenyatta International,Nairobi,Kenya,5.95,9/2/2022
+DL9517,Delta Air Lines,John F. Kennedy International,New York,USA,4:06 AM,Logan International,Boston,USA,10.22,10/25/2022
+SK2359,SAS Scandinavian,Copenhagen Airport,Copenhagen,Denmark,12:33 AM,Charles de Gaulle,Paris,France,17.82,8/27/2022
+UA6087,United Airlines,Los Angeles International,Los Angeles,USA,11:49 AM,San Francisco International,San Francisco,USA,15.83,6/19/2022
+DL4495,Delta Air Lines,John F. Kennedy International,New York,USA,3:30 AM,Miami International,Miami,USA,5.97,7/11/2022
+ET8511,Ethiopian Airlines,Bole International,Addis Ababa,Ethiopia,12:39 PM,Hamad International,Doha,Qatar,11.05,12/4/2022
+AV8306,Avianca,El Dorado International,Bogotá,Colombia,9:56 PM,O'Hare International,Chicago,USA,9.68,11/18/2022
+AZ8496,Alitalia,Leonardo da Vinci International,Rome,Italy,7:30 PM,Charles de Gaulle,Paris,France,5.41,1/1/2022
+DL1762,Delta Air Lines,John F. Kennedy International,New York,USA,12:06 PM,Cairo International,Cairo,Egypt,4.15,2/8/2022
+DL1090,Delta Air Lines,John F. Kennedy International,New York,USA,6:30 PM,Ministro Pistarini International,Buenos Aires,Argentina,17.79,3/20/2022
+AZ9301,Alitalia,Leonardo da Vinci International,Rome,Italy,10:48 AM,Charles de Gaulle,Paris,France,19.77,12/9/2022
+AI5467,Air India,Indira Gandhi International,Delhi,India,10:40 AM,Incheon International,Seoul,South Korea,4.89,5/23/2022
+CX2731,Cathay Pacific,Hong Kong International,Hong Kong,China,5:18 PM,Changi,Singapore,Singapore,1.18,10/6/2022
+AC3232,Air Canada,Toronto Pearson,Toronto,Canada,8:10 AM,John F. Kennedy International,New York,USA,8.17,12/7/2022
+AI6000,Air India,Indira Gandhi International,Delhi,India,2:07 PM,Chhatrapati Shivaji International,Mumbai,India,12.83,11/17/2022
+AC3027,Air Canada,Toronto Pearson,Toronto,Canada,10:38 AM,São Paulo/Guarulhos International,São Paulo,Brazil,16.9,11/10/2022
+KE7368,Korean Air,Incheon International,Seoul,South Korea,9:47 AM,Haneda,Tokyo,Japan,5.35,8/28/2022
+AF8660,Air France,Charles de Gaulle,Paris,France,4:58 AM,Frankfurt Airport,Frankfurt,Germany,14.32,9/24/2022
+DL4369,Delta Air Lines,John F. Kennedy International,New York,USA,10:07 AM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,5.82,11/5/2022
+DL1921,Delta Air Lines,John F. Kennedy International,New York,USA,10:33 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,20.95,1/16/2022
+AC9441,Air Canada,Toronto Pearson,Toronto,Canada,9:48 AM,John F. Kennedy International,New York,USA,13.91,12/15/2022
+SQ4044,Singapore Airlines,Changi,Singapore,Singapore,3:14 PM,Hong Kong International,Hong Kong,China,6.41,1/28/2022
+AI1237,Air India,Indira Gandhi International,Delhi,India,6:53 AM,Chhatrapati Shivaji International,Mumbai,India,17.28,12/9/2022
+NZ3010,Air New Zealand,Auckland Airport,Auckland,New Zealand,5:28 PM,Sydney Airport,Sydney,Australia,3.03,7/2/2022
+AC3846,Air Canada,Toronto Pearson,Toronto,Canada,4:16 AM,Auckland Airport,Auckland,New Zealand,9.27,11/20/2022
+NH7897,All Nippon Airways,Haneda,Tokyo,Japan,10:39 AM,Cape Town International,Cape Town,South Africa,23.41,9/22/2022
+TG1711,Thai Airways,Suvarnabhumi,Bangkok,Thailand,2:45 PM,Incheon International,Seoul,South Korea,15.68,7/6/2022
+QR8903,Qatar Airways,Hamad International,Doha,Qatar,4:55 PM,Bole International,Addis Ababa,Ethiopia,17.72,10/28/2022
+DL2404,Delta Air Lines,John F. Kennedy International,New York,USA,4:50 PM,Hartsfield-Jackson Atlanta,Atlanta,USA,4.63,11/13/2022
+NH3973,All Nippon Airways,Haneda,Tokyo,Japan,5:22 PM,Incheon International,Seoul,South Korea,6.49,1/31/2022
+LA1166,LATAM Airlines,São Paulo/Guarulhos International,São Paulo,Brazil,1:32 PM,Ministro Pistarini International,Buenos Aires,Argentina,22.47,7/26/2022
+QF6834,Qantas,Sydney Airport,Sydney,Australia,9:23 PM,Hong Kong International,Hong Kong,China,3.98,6/17/2022
+WN8112,Southwest Airlines,Los Angeles International,Los Angeles,USA,9:11 PM,San Francisco International,San Francisco,USA,3.18,8/15/2022
+AZ9476,Alitalia,Leonardo da Vinci International,Rome,Italy,4:32 AM,Charles de Gaulle,Paris,France,4.59,6/3/2022
+AI1179,Air India,Indira Gandhi International,Delhi,India,10:53 AM,Copenhagen Airport,Copenhagen,Denmark,4.21,11/2/2022
+DL3294,Delta Air Lines,John F. Kennedy International,New York,USA,9:25 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,19.4,2/2/2022
+SA4674,South African Airways,O.R. Tambo International,Johannesburg,South Africa,3:02 AM,Charles de Gaulle,Paris,France,2.6,3/2/2022
+IB9593,Iberia,Adolfo Suárez Madrid–Barajas,Madrid,Spain,5:33 PM,Jomo Kenyatta International,Nairobi,Kenya,23.4,6/4/2022
+DL2308,Delta Air Lines,John F. Kennedy International,New York,USA,11:56 AM,Hartsfield-Jackson Atlanta,Atlanta,USA,10.65,7/24/2022
+EK8649,Emirates,Dubai International,Dubai,UAE,10:00 AM,Adolfo Suárez Madrid–Barajas,Madrid,Spain,9.95,12/19/2022
+WN8555,Southwest Airlines,Los Angeles International,Los Angeles,USA,8:26 AM,Denver International,Denver,USA,12.0,9/9/2022
